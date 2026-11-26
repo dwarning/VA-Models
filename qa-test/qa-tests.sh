@@ -14,5 +14,9 @@ cd bsimbulk/pmos
 ./run ngspice
 cd ../../
 
+cd hicum2/npn
+./run ngspice
+cd ../../
+
 echo done
 

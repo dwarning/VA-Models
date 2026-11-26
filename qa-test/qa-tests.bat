@@ -7,7 +7,7 @@ set "simulator=%~1"
 if "%simulator%"=="" set "simulator=ngspice"
 
 pushd "%~dp0"
-for %%D in (bsim4\nmos bsim4\pmos bsimbulk\nmos bsimbulk\pmos) do (
+for %%D in (bsim4\nmos bsim4\pmos bsimbulk\nmos bsimbulk\pmos hicum2\npn) do (
     echo.
     echo ====== %%D
     pushd "%%D"
