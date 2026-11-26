@@ -7,10 +7,10 @@ cd bsim4/pmos
 ./run ngspice
 cd ../../
 
-cd bsimbulk/nmos
+cd bsim6/nmos
 ./run ngspice
 cd ../../
-cd bsimbulk/pmos
+cd bsim6/pmos
 ./run ngspice
 cd ../../
 

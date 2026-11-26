@@ -1,6 +1,6 @@
 
 //
-// test specification for bsim6 (version 6.1.1_beta1), now bsimbulk
+// test specification for bsim6 (version 6.1.1_beta1)
 //
 
 //
@@ -36,7 +36,7 @@ temperature                 27 -50 150
 checkPolarity               no
 symmetricPins               d s
 scaleParameters             m
-osdiFile                    bsimbulk.osdi
+osdiFile                    bsim6.osdi version=6.1.1
 
 //
 // Specific tests
