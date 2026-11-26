@@ -368,7 +368,7 @@ foreach $test (@Test) {
         }
         if (-r $refFile && -r $simFile) {
             $message=sprintf("     variant: %-20s************************ comparison failed\n",$variant);
-            if (open(IF,"$programDirectory/compareSimulationResults.pl $flag -c $clip -r $relTol -n $ndigit $refFile $simFile|")) {
+            if (open(IF,"$^X -x $programDirectory/compareSimulationResults.pl $flag -c $clip -r $relTol -n $ndigit $refFile $simFile|")) {
                 while (<IF>) {chomp;$message=$_;}
                 close(IF);
             }

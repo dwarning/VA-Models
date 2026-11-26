@@ -21,6 +21,7 @@ if (defined($main::simulatorCommand)) {
 }
 $netlistFile="ngspiceCkt";
 use strict;
+use File::Spec;
 
 sub version {
     my($version,$vaVersion);
@@ -37,7 +38,7 @@ sub version {
     print OF ".endc";
     print OF ".end";
     close(OF);
-    if (!open(SIMULATE,"$simulate::simulatorCommand < $simulate::netlistFile 2>/dev/null|")) {
+    if (!open(SIMULATE,"$simulate::simulatorCommand < $simulate::netlistFile 2>".File::Spec->devnull()."|")) {
         die("ERROR: cannot run $simulate::simulatorCommand, stopped");
     }
     while (<SIMULATE>) {
@@ -140,7 +141,7 @@ sub runNoiseTest {
 #   Run simulations and get the results
 #
 
-                if (!open(SIMULATE,"$simulate::simulatorCommand < $simulate::netlistFile 2>/dev/null|")) {
+                if (!open(SIMULATE,"$simulate::simulatorCommand < $simulate::netlistFile 2>".File::Spec->devnull()."|")) {
                     die("ERROR: cannot run $simulate::simulatorCommand, stopped");
                 }
                 $inData=0;
@@ -293,7 +294,7 @@ sub runAcTest {
 #   Run simulations and get the results
 #
 
-                if (!open(SIMULATE,"$simulate::simulatorCommand < $simulate::netlistFile 2>/dev/null|")) {
+                if (!open(SIMULATE,"$simulate::simulatorCommand < $simulate::netlistFile 2>".File::Spec->devnull()."|")) {
                     die("ERROR: cannot run $simulate::simulatorCommand, stopped");
                 }
                 $inData=0;
@@ -449,7 +450,7 @@ sub runDcTest {
 #   Run simulations and get the results
 #
 
-            if (!open(SIMULATE,"$simulate::simulatorCommand < $simulate::netlistFile 2>/dev/null|")) {
+            if (!open(SIMULATE,"$simulate::simulatorCommand < $simulate::netlistFile 2>".File::Spec->devnull()."|")) {
                 die("ERROR: cannot run $simulate::simulatorCommand, stopped");
             }
             $inResults=0;
