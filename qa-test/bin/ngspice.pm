@@ -555,10 +555,33 @@ sub generateCommonNetlistInfo {
         }
     }
     if (defined($main::osdiFile)) {
-        my $osdifile = $main::osdiFile;
-#        $osdifile =~ s/\.va$/\.osdi/;
+#
+#   osdiFile <file>.osdi[:<module>] [bind options]
+#   keyLetter n:     native model card, module loaded with pre_osdi
+#   keyLetter m/q/d: SPICE model card (nmos level=.. etc.), the level of the
+#                    n/pTypeSelectionArguments is bound to the module with
+#                    pre_osdi_bind (ngspice-48), further words of osdiFile
+#                    are passed as options (polarity=, alias=, ignore=, ...)
+#
+        my ($osdifile,@bindopts) = split(/\s+/,$main::osdiFile);
+        my %bindclass = (m => "mos", q => "bjt", d => "dio");
+        my $class = $bindclass{lc($main::keyLetter)};
         print OF ".control";
-        print OF "pre_osdi $osdifile";
+        if (defined($class)) {
+            my %done;
+            foreach my $sel ($main::nTypeSelectionArguments,$main::pTypeSelectionArguments) {
+                next if (!defined($sel));
+                if ($sel !~ /\blevel\s*=\s*([^\s,]+)/i) {
+                    die("ERROR: keyLetter $main::keyLetter needs level= in TypeSelectionArguments for pre_osdi_bind, stopped");
+                }
+                my $level = $1;
+                next if ($done{$level}++);
+                print OF join(" ","pre_osdi_bind",$class,$level,$osdifile,@bindopts);
+            }
+        } else {
+            $osdifile =~ s/(\.osdi):\S+$/$1/i;   # :<module> only for pre_osdi_bind
+            print OF "pre_osdi $osdifile";
+        }
         if ($opvars ne "") {
             print OF "save $opvars";
         }
