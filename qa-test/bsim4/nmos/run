@@ -1,5 +1,7 @@
 #!/bin/sh
 
+cd "$(dirname "$0")" || exit 1
+
 simulator="$1"
 if [ -z "$1" ] ; then
   simulator="ngspice"
