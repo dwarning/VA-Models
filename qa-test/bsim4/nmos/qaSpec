@@ -14,13 +14,9 @@
 // parameters.
 //
 
-`ifdef spice
+`ifdef ngspice
 nTypeSelectionArguments nmos level=14 version=4.5.0
 pTypeSelectionArguments pmos level=14 version=4.5.0
-`endif
-`ifdef ngspice
-nTypeSelectionArguments bsim4va
-pTypeSelectionArguments bsim4va
 `endif
 `ifdef hspice
 nTypeSelectionArguments nmos level=54 version=4.7
@@ -31,7 +27,7 @@ pTypeSelectionArguments pmos level=54 version=4.7
 // General test-independent information
 //
 
-keyLetter                   n
+keyLetter                   m
 pins                        d g s b
 linearScale                 w l ps pd
 areaScale                   as ad
