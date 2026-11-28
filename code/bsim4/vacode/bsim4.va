@@ -70,7 +70,7 @@ Attribution-NonCommercial 4.0 International (CC-BY-NC 4.0)
 
 // For now, set NOISE to 0 to disable noise.
 `define NOISE 1
-//`define NOISE_DERIVATIVES 1
+`define NOISE_DERIVATIVES 1
 `define KboQ `P_K / `P_Q
 `define NMOS 1
 `define PMOS -1
@@ -5210,7 +5210,7 @@ module bsim4va(d, g, s, b);
                 //if (BSIM4sourceConductance == 0.0 ) begin /*TODO: always keeps internal nodes,we used all full static nodes at setup.*/
                 if (BSIM4sourceConductance == 0.0 && (BSIM4rsh > 0
                     && (!$param_given(nrs) && BSIM4rgeoMod != 0)
-                    || BSIM4rdsMod != 0) ) begin
+                    || BSIM4rdsMod != 0 || BSIM4tnoiMod == 1 ) ) begin
                     BSIM4sourceConductance = 1.0e3; /* mho */
                     $strobe ("Warning: (instance X*) Source diffusion conductance reset to 1.0e3 mho.\n");
                 end
@@ -5232,7 +5232,7 @@ module bsim4va(d, g, s, b);
                 //if (BSIM4drainConductance == 0.0 ) begin /*TODO: need to remove internal nodes? but we used all full static nodes at setup.*/
                 if (BSIM4drainConductance == 0.0 && (BSIM4rsh > 0
                     && (!$param_given(nrd) && BSIM4rgeoMod != 0)
-                    || BSIM4rdsMod != 0 ) ) begin
+                    || BSIM4rdsMod != 0 || BSIM4tnoiMod == 1 ) ) begin
                     BSIM4drainConductance = 1.0e3; /* mho */
                     $strobe ("Warning: (instance X*) Drain diffusion conductance reset to 1.0e3 mho.\n");
                 end
@@ -9588,7 +9588,7 @@ module bsim4va(d, g, s, b);
                 if (BSIM4drainConductance != 1000)
                     gdpr = BSIM4drainConductance;
                 else
-                    gspr = 0;
+                    gdpr = 0;
 
                 if (grdsw > 0.0)
                     inv_grdsw = 1.0 / grdsw; /* used below */

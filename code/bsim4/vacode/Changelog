@@ -1,3 +1,7 @@
+Activate NOISE_DERIVATIVES
+Line ~5211 and ~5232: set 0 conductance to 1e3 for tnoiMod=1
+Typo l. 9589 gdpr instead gspr
+
 Correct NI0SUB default parameter for new material mode (mtrlmod=1)
 Remove initial block pseudo event for other compiler then adms
 
