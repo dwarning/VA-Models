@@ -1,3 +1,5 @@
+hicumL2V2p4p0.va: Remove gmin from bp-si branch
+
 Update version 3.1.0
 Use Gmin macro instead gmin from init section
 Xyce:
