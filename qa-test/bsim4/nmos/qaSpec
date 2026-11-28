@@ -1,6 +1,6 @@
 
 //
-// Test specification for bsim4 (version 4.5.0)
+// Test specification for bsim4 (version 4.8.0), noise reference from 4.6.0
 //
 
 //
@@ -15,12 +15,12 @@
 //
 
 `ifdef ngspice
-nTypeSelectionArguments nmos level=14 version=4.5.0
-pTypeSelectionArguments pmos level=14 version=4.5.0
+nTypeSelectionArguments nmos level=14 version=4.8.0
+pTypeSelectionArguments pmos level=14 version=4.8.0
 `endif
 `ifdef hspice
-nTypeSelectionArguments nmos level=54 version=4.7
-pTypeSelectionArguments pmos level=54 version=4.7
+nTypeSelectionArguments nmos level=54 version=4.8
+pTypeSelectionArguments pmos level=54 version=4.8
 `endif
 
 //
