@@ -13,8 +13,6 @@
 // parameters.
 //
 
-`ifdef spice
-`endif
 `ifdef hspice
   nTypeSelectionArguments     npn level=8 version=2.40
   pTypeSelectionArguments     pnp level=8 version=2.40
@@ -26,14 +24,6 @@
 `ifdef ads
   nTypeSelectionArguments     hic2_full type=1
   pTypeSelectionArguments     hic2_full type=-1
-`endif
-`ifdef eldo
-`endif
-`ifdef nexxim
-`endif
-`ifdef smartspice
-`endif
-`ifdef mica
 `endif
 `ifdef ngspice
   nTypeSelectionArguments     npn level=8 version=2.40
@@ -48,8 +38,8 @@ keyLetter                   q
 pins                        coll base emit subs
 //verilogaFile                vacode/hicumL2V2p4p0.va
 //float                       therm
-checkPolarity               n
-osdiFile                    hicumL2.osdi
+checkPolarity               y
+osdiFile                    hicumL2V2p4p0.osdi
 
 test fgum_dc_npn_1D
 temperature -50 0 27 50 100 150
@@ -120,7 +110,7 @@ temperature 27
 biases V(emit)=0 V(subs)=0
 biasSweep V(base)=0.750000,1.050000,0.010000
 biasList V(coll)=0.500000,1.000000,1.500000
-freq dec 10 1e+010 2e+010
+freq oct 3 1e+010 2e+010
 outputs G(base,base) G(base,coll) G(coll,base) G(coll,coll) C(base,base) C(base,coll) C(coll,base) C(coll,coll)
 modelParameters parameters/npn_1D_breakdown
 
@@ -137,7 +127,7 @@ temperature 27
 biases V(emit)=0 V(subs)=0
 biasSweep V(base)=0.750000,1.050000,0.010000
 biasList V(coll)=0.500000,1.000000,1.500000
-freq dec 10 1e+010 2e+010
+freq oct 3 1e+010 2e+010
 outputs G(base,base) G(base,coll) G(coll,base) G(coll,coll) C(base,base) C(base,coll) C(coll,base) C(coll,coll)
 modelParameters parameters/npn_full
 
@@ -154,7 +144,7 @@ temperature 27
 biases V(emit)=0 V(subs)=0
 biasSweep V(base)=0.750000,1.050000,0.010000
 biasList V(coll)=0.500000,1.000000,1.500000
-freq dec 10 1e+010 2e+010
+freq oct 3 1e+010 2e+010
 outputs G(base,base) G(base,coll) G(coll,base) G(coll,coll) C(base,base) C(base,coll) C(coll,base) C(coll,coll)
 modelParameters parameters/npn_full_sh
 
@@ -187,7 +177,7 @@ temperature 27
 biases V(emit)=0 V(subs)=0
 biasSweep V(base)=0.750000,1.050000,0.010000
 biasList V(coll)=0.500000,1.000000,1.500000
-freq dec 10 1e+010 2e+010
+freq oct 3 1e+010 2e+010
 outputs G(base,base) G(base,coll) G(coll,base) G(coll,coll) C(base,base) C(base,coll) C(coll,base) C(coll,coll)
 modelParameters parameters/npn_full_subcoupl_peri_con
 
@@ -204,7 +194,7 @@ temperature 27
 biases V(emit)=0 V(subs)=0
 biasSweep V(base)=0.750000,1.050000,0.010000
 biasList V(coll)=0.500000,1.000000,1.500000
-freq dec 10 1e+010 2e+010
+freq oct 3 1e+010 2e+010
 outputs G(base,base) G(base,coll) G(coll,base) G(coll,coll) C(base,base) C(base,coll) C(coll,base) C(coll,coll)
 modelParameters parameters/npn_vert_nqs
 
