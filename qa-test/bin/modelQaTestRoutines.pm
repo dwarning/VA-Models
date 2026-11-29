@@ -53,9 +53,15 @@ sub processSetup {
         }
         if (s/^osdiFile\s+//i) {
             $main::osdiFile=$_;
-#            if (! -f $main::osdiFile) {
-#                die("ERROR: cannot find file $main::osdiFile, stopped");
-#            }
+            my($file)=split(/\s+/,$_);          # without osdi_bind options
+            $file=~s/(\.osdi):\S+$/$1/i;        # without :module
+            if ($main::simulatorName eq "ngspice"
+                && ! -f $file
+                && !(defined($ENV{NGSPICE_OSDI_DIR}) && -f "$ENV{NGSPICE_OSDI_DIR}/$file")) {
+                warn("WARNING: osdiFile $file not found in the current directory or NGSPICE_OSDI_DIR,\n"
+                    ."         ngspice must find it next to its executable, otherwise the test\n"
+                    ."         fails (keyLetter n) or uses the built-in model (keyLetter m/q/d)\n");
+            }
             next;
         }
         if (s/^(pins|terminals)\s+//i) {
@@ -227,6 +233,9 @@ sub processTestSpec {
                 if ($Field[$i] =~ /^[IV]$/) {
                     $main::outputDc=1;
                     ++$i;
+                    if (!defined($Field[$i])) {
+                        die("ERROR: no pin listed for DC output, stopped");
+                    }
                     if (!$main::isPin{$Field[$i]}) {
                         die("ERROR: pin $Field[$i] listed for DC output is not a specified pin, stopped");
                     }
@@ -236,12 +245,18 @@ sub processTestSpec {
                     $main::outputAc=1;
                     push(@main::Outputs,lc($Field[$i]));
                     ++$i;
+                    if (!defined($Field[$i])) {
+                        die("ERROR: no measure pin listed for AC output, stopped");
+                    }
                     if (!$main::isPin{$Field[$i]}) {
                         die("ERROR: pin $Field[$i] listed for AC output is not a specified pin, stopped");
                     }
                     $main::Outputs[$#main::Outputs].=" $Field[$i]";
                     $isAnalysisPin{$Field[$i]}=1;
                     ++$i;
+                    if (!defined($Field[$i])) {
+                        die("ERROR: no force pin listed for AC output, stopped");
+                    }
                     if (!$main::isPin{$Field[$i]}) {
                         die("ERROR: pin $Field[$i] listed for AC output is not a specified pin, stopped");
                     }
@@ -253,6 +268,9 @@ sub processTestSpec {
                     my($noi1,$noi2);
                     $main::outputNoise=1;
                     ++$i;
+                    if (!defined($Field[$i])) {
+                        die("ERROR: no pin listed for noise output, stopped");
+                    }
                     $noi1 = $Field[$i];
                     $isAnalysisPin{$noi1}=1;
                     if (!$main::isPin{$noi1}) {

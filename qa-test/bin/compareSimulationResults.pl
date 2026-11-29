@@ -180,10 +180,10 @@ sub compareResults {
     my(@RefRes,@SimRes,@ColNames,$matchType,$mag,$lo,$hi);
 
     return("ERROR: cannot open file $refFile") if (!open(IF,"$refFile"));
-    while (<IF>) {chomp;push(@Ref,$_)}
+    while (<IF>) {s/^\s+//;s/\s+$//;push(@Ref,$_)} # also removes CR of DOS line ends
     close(IF);
     return("ERROR: cannot open file $simFile") if (!open(IF,"$simFile"));
-    while (<IF>) {chomp;push(@Sim,$_)}
+    while (<IF>) {s/^\s+//;s/\s+$//;push(@Sim,$_)}
     close(IF);
     if ($main::verbose && $#Ref != $#Sim) {print STDERR "Reference points: $#Ref\nSimulated points: $#Sim"}
     return("FAIL        (probably from some simulation failure)") if ($#Ref != $#Sim || $#Sim<1);

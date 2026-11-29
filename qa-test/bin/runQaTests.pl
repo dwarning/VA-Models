@@ -331,10 +331,14 @@ if ($reallyVerbose) {
 } else {
     $flag="";
 }
+$nTestToDo=0;
+foreach $test (@Test) {++$nTestToDo if (!%doTest || $doTest{$test})}
+$nDone=0;
 foreach $test (@Test) {
     next if (%doTest && !$doTest{$test});
+    ++$nDone;
 
-    if ($verbose) {print "\n****** Running test ($simulatorName): $test"}
+    if ($verbose) {print "\n****** Running test ($simulatorName): $test ($nDone of $nTestToDo)"}
 
     undef($outputDc);
     undef($outputAc);

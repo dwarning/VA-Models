@@ -6,6 +6,12 @@
 #
 # Rel   Date         Who               Comments
 # ===   ==========   ===============   ========
+# 1.6   11/29/2026   Dietmar Warning   V(n1,n2) referenced biases, noise between two
+#                                      pins, Q output, m-factor of floating noise pin
+#                                      no longer changes the polarity factor of
+#                                      the following pins
+# 1.5   11/26/2026   Dietmar Warning   osdiFile with pre_osdi/pre_osdi_bind, portable
+#                                      null device
 # 1.4   07/06/2024   Geoffrey Coram    Temperature sweep
 # 1.3   06/24/2024   Geoffrey Coram    Noise on floating pin
 # 1.2   04/15/2024   Geoffrey Coram    Support op-pt values
@@ -53,6 +59,26 @@ sub version {
     }
     close(SIMULATE);
     return($version,$vaVersion);
+}
+
+#
+#   Print a bias source from node to ground, or, for a V(n1,n2) referenced
+#   bias, from node to the actual voltage of the reference pin (copied by
+#   a voltage-controlled voltage source, so no current is drawn from it).
+#   $suffix is appended to all node names (used for the AC subcircuit copies).
+#
+
+sub biasSource {
+    my($pin,$value,$suffix)=@_;
+    my($ref);
+    $suffix="" if (!defined($suffix));
+    if (defined($main::referencePinFor{$pin})) {
+        $ref=$main::referencePinFor{$pin};
+        print OF "v_$pin$suffix $pin$suffix ${pin}${suffix}_$ref $value";
+        print OF "e_$pin$suffix ${pin}${suffix}_$ref 0 $ref$suffix 0 1";
+    } else {
+        print OF "v_$pin$suffix $pin$suffix 0 $value";
+    }
 }
 
 sub runNoiseTest {
@@ -114,21 +140,23 @@ sub runNoiseTest {
                     if ($main::isFloatingPin{$pin}) {
                         print OF "r_$pin $pin 0 1e15";
                     } elsif ($pin eq $main::biasListPin) {
-                        print OF "v_$pin $pin 0 $biasVoltage";
+                        &biasSource($pin,$biasVoltage);
                     } elsif ($pin eq $main::biasSweepPin) {
-                        print OF "v_$pin $pin 0 $sweepVoltage";
+                        &biasSource($pin,$sweepVoltage);
                     } else {
-                        print OF "v_$pin $pin 0 $main::BiasFor{$pin}";
+                        &biasSource($pin,$main::BiasFor{$pin});
                     }
                 }
                 print OF "x1 ".join(" ",@main::Pin)." mysub";
-                if (! $main::isFloatingPin{$noisePin}) {
+                if ($main::outputNoise != 2 && ! $main::isFloatingPin{$noisePin}) {
                     print OF "hn 0 n_$noisePin v_$noisePin 1";
                 }
                 print OF ".control";
                 print OF "set sqrnoise";
                 print OF ".endc";
-                if ($main::isFloatingPin{$noisePin}) {
+                if ($main::outputNoise == 2) {
+                    print OF ".noise v($noisePin,$main::Outputs[1]) vin $main::frequencySpec";
+                } elsif ($main::isFloatingPin{$noisePin}) {
                     print OF ".noise v($noisePin) vin $main::frequencySpec";
                 } else {
                     print OF ".noise v(n_$noisePin) vin $main::frequencySpec";
@@ -180,8 +208,10 @@ sub runNoiseTest {
     } else {
         printf OF ("Freq");
     }
-    foreach (@main::Outputs) {
-        printf OF (" N($_)");
+    if ($main::outputNoise == 2) {
+        printf OF (" N($main::Outputs[0],$main::Outputs[1])");
+    } else {
+        printf OF (" N($main::Outputs[0])");
     }
     printf OF ("\n");
     for ($i=0;$i<=$#X;++$i) {
@@ -206,9 +236,9 @@ sub runNoiseTest {
 sub runAcTest {
     my($variant,$outputFile)=@_;
     my(@TempList,@SweepList,$sweepValue);
-    my($arg,$name,$value,$type,$pin,$mPin,$fPin,%NextPin);
+    my($arg,$name,$value,$type,$pin,$mPin,$fPin,%NextPin,$first_fPin);
     my(@BiasList,$acStim,$i,@Field);
-    my(@X,$omega,$twoPi,%g,%c,$temperature,$biasVoltage,$sweepVoltage,$inData,$outputLine);
+    my(@X,$omega,$twoPi,%g,%c,%q,$temperature,$biasVoltage,$sweepVoltage,$inData,$outputLine);
     $twoPi=8.0*atan2(1.0,1.0);
 
 #
@@ -226,9 +256,13 @@ sub runAcTest {
         foreach $fPin (@main::Pin) {
             @{$g{$mPin,$fPin}}=();
             @{$c{$mPin,$fPin}}=();
+            @{$q{$mPin,$fPin}}=();
         }
     }
     @X=();
+    foreach $fPin (@main::Pin) {
+        if ($main::needAcStimulusFor{$fPin}) {$first_fPin=$fPin;last}
+    }
     if (defined($main::biasSweepSpec)) {
         @TempList = @main::Temperature;
         @SweepList = @main::BiasSweepList;
@@ -270,20 +304,20 @@ sub runAcTest {
                         if ($main::isFloatingPin{$mPin}) {
                             print OF "r_${mPin}_$fPin ${mPin}_$fPin 0 1e15";
                         } elsif ($mPin eq $main::biasListPin) {
-                            print OF "v_${mPin}_$fPin ${mPin}_$fPin 0 $biasVoltage$acStim";
+                            &biasSource($mPin,"$biasVoltage$acStim","_$fPin");
                         } elsif ($mPin eq $main::biasSweepPin) {
-                            print OF "v_${mPin}_$fPin ${mPin}_$fPin 0 $sweepVoltage$acStim";
+                            &biasSource($mPin,"$sweepVoltage$acStim","_$fPin");
                         } else {
-                            print OF "v_${mPin}_$fPin ${mPin}_$fPin 0 $main::BiasFor{$mPin}$acStim";
+                            &biasSource($mPin,"$main::BiasFor{$mPin}$acStim","_$fPin");
                         }
                     }
                     print OF "x_$fPin ".join("_$fPin ",@main::Pin)."_$fPin mysub";
                 }
                 print OF ".ac $main::frequencySpec";
-                foreach $mPin (@main::Pin) {
-                    next if (!$main::needAcStimulusFor{$mPin});
-                    foreach $fPin (@main::Pin) {
-                        next if (!$main::needAcStimulusFor{$fPin});
+                foreach $fPin (@main::Pin) {
+                    next if (!$main::needAcStimulusFor{$fPin});
+                    foreach $mPin (@main::Pin) {
+                        next if ($main::isFloatingPin{$mPin});
                         print OF ".print ac i(v_${mPin}_$fPin)";
                     }
                 }
@@ -306,7 +340,7 @@ sub runAcTest {
                     @Field=split;
                     if (/^\*/ || ($#Field != 3)) {$inData=0;}
                     next if (!$inData);
-                    if (($main::fMin != $main::fMax) && ($mPin eq $fPin) && ($mPin eq $main::Pin[0])) {
+                    if (($main::fMin != $main::fMax) && ($mPin eq $fPin) && ($fPin eq $first_fPin)) {
                         push(@X,1*$Field[1]);
                     }
                     push(@{$g{$mPin,$fPin}},$Field[2]);
@@ -315,6 +349,11 @@ sub runAcTest {
                         push(@{$c{$mPin,$fPin}},$Field[3]/$omega);
                     } else {
                         push(@{$c{$mPin,$fPin}},-1*$Field[3]/$omega);
+                    }
+                    if (abs($Field[2]) > 1.0e-99) {
+                        push(@{$q{$mPin,$fPin}},$Field[3]/$Field[2]);
+                    } else {
+                        push(@{$q{$mPin,$fPin}},1.0e99);
                     }
                 }
                 close(SIMULATE);
@@ -353,9 +392,15 @@ sub runAcTest {
                 } else {
                     undef($outputLine);last;
                 }
-            } else {
+            } elsif ($type eq "c") {
                 if (defined(${$c{$mPin,$fPin}}[$i])) {
                     $outputLine.=" ${$c{$mPin,$fPin}}[$i]";
+                } else {
+                    undef($outputLine);last;
+                }
+            } else {
+                if (defined(${$q{$mPin,$fPin}}[$i])) {
+                    $outputLine.=" ${$q{$mPin,$fPin}}[$i]";
                 } else {
                     undef($outputLine);last;
                 }
@@ -421,11 +466,11 @@ sub runDcTest {
                 if ($main::isFloatingPin{$pin}) {
                     print OF "r_$pin $pin 0 1e15";
                 } elsif ($pin eq $main::biasListPin) {
-                    print OF "v_$pin $pin 0 $biasVoltage";
+                    &biasSource($pin,$biasVoltage);
                 } elsif ($pin eq $main::biasSweepPin) {
-                    print OF "v_$pin $pin 0 $start";
+                    &biasSource($pin,$start);
                 } else {
-                    print OF "v_$pin $pin 0 $main::BiasFor{$pin}";
+                    &biasSource($pin,$main::BiasFor{$pin});
                 }
             }
             print OF "x1 ".join(" ",@main::Pin)." mysub";
@@ -517,7 +562,7 @@ sub runDcTest {
 
 sub generateCommonNetlistInfo {
     my($variant,$temperature)=@_;
-    my(@Pin_x,$arg,$name,$value,$eFactor,$fFactor,$pin);
+    my(@Pin_x,$arg,$name,$value,$eFactor,$fFactor,$nFactor,$pin);
     if (!defined($main::keyLetter)) {
         if (defined($main::verilogaFile)) {
             $main::keyLetter="N";
@@ -593,14 +638,14 @@ sub generateCommonNetlistInfo {
     }
     print OF ".subckt mysub ".join(" ",@Pin_x);
     foreach $pin (@main::Pin) {
-        if ($main::isFloatingPin{$pin}) { # assumed "dt" thermal pin, no scaling sign change
+        if ($main::isFloatingPin{$pin}) {
             if ($main::outputNoise && $pin eq $main::Outputs[0]) {
                 if ($variant=~/^m$/) {
-                    $eFactor=sqrt($main::mFactor);
+                    $nFactor=sqrt($main::mFactor);
                 } else {
-                    $eFactor=1;
+                    $nFactor=1;
                 }
-                print OF "e_$pin ${pin}_x 0 ${pin} 0 $eFactor";
+                print OF "e_$pin ${pin}_x 0 ${pin} 0 $nFactor";
             } else { # assumed "dt" thermal pin, no scaling sign change
                 print OF "v_$pin ${pin} ${pin}_x 0";
             }
