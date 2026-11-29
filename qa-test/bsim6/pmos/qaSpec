@@ -754,7 +754,7 @@ outputs                     N(g)
 instanceParameters          w=10.0e-6 l=0.1e-6 as=5e-12 ad=5e-12 ps=21e-6 pd=21e-6
 modelParameters             parameters/pmosParameters
 modelParameters             igbmod=0 igcmod=1 gidlmod=1
-modelparameters             saref=3.0e-6 sbref=3.0e-6 kuo=2e-8 kvsat=0.1 kvtho=2.5e-9
+modelparameters             saref=3.0e-6 sbref=3.0e-6 ku0=2e-8 kvsat=0.1 kvth0=2.5e-9
 
 test                        acnoise2g_sw
 biases                      V(s)=0 V(b)=0 V(d)=-0.05
@@ -764,7 +764,7 @@ outputs                     N(g)
 instanceParameters          w=10.0e-6 l=0.1e-6 as=5e-12 ad=5e-12 ps=21e-6 pd=21e-6
 modelParameters             parameters/pmosParameters
 modelParameters             igbmod=0 igcmod=1 gidlmod=1
-modelparameters             saref=3.0e-6 sbref=3.0e-6 kuo=2e-8 kvsat=0.1 kvtho=2.5e-9
+modelparameters             saref=3.0e-6 sbref=3.0e-6 ku0=2e-8 kvsat=0.1 kvth0=2.5e-9
 
 test                        acnoise1g_lw
 biases                      V(s)=0 V(b)=0 V(d)=-1.0
@@ -774,7 +774,7 @@ outputs                     N(g)
 instanceParameters          w=10.0e-6 l=1e-6 as=5e-12 ad=5e-12 ps=21e-6 pd=21e-6
 modelParameters             parameters/pmosParameters
 modelParameters             igbmod=0 igcmod=1 gidlmod=1
-modelparameters             saref=3.0e-6 sbref=3.0e-6 kuo=2e-8 kvsat=0.1 kvtho=2.5e-9
+modelparameters             saref=3.0e-6 sbref=3.0e-6 ku0=2e-8 kvsat=0.1 kvth0=2.5e-9
 
 test                        acnoise2g_lw
 biases                      V(s)=0 V(b)=0 V(d)=-0.05
@@ -784,7 +784,7 @@ outputs                     N(g)
 instanceParameters          w=10.0e-6 l=1e-6 as=5e-12 ad=5e-12 ps=21e-6 pd=21e-6
 modelParameters             parameters/pmosParameters
 modelParameters             igbmod=0 igcmod=1 gidlmod=1
-modelparameters             saref=3.0e-6 sbref=3.0e-6 kuo=2e-8 kvsat=0.1 kvtho=2.5e-9
+modelparameters             saref=3.0e-6 sbref=3.0e-6 ku0=2e-8 kvsat=0.1 kvth0=2.5e-9
 
 test                        acnoise1g_lt
 biases                      V(s)=0 V(b)=0 V(d)=-1.0
@@ -794,7 +794,7 @@ outputs                     N(g)
 instanceParameters          w=0.5e-6 l=1e-6 as=5e-12 ad=5e-12 ps=21e-6 pd=21e-6
 modelParameters             parameters/pmosParameters
 modelParameters             igbmod=0 igcmod=1 gidlmod=1
-modelparameters             saref=3.0e-6 sbref=3.0e-6 kuo=2e-8 kvsat=0.1 kvtho=2.5e-9
+modelparameters             saref=3.0e-6 sbref=3.0e-6 ku0=2e-8 kvsat=0.1 kvth0=2.5e-9
 
 test                        acnoise2g_lt
 biases                      V(s)=0 V(b)=0 V(d)=-0.05
@@ -804,7 +804,7 @@ outputs                     N(g)
 instanceParameters          w=0.5e-6 l=1e-6 as=5e-12 ad=5e-12 ps=21e-6 pd=21e-6
 modelParameters             parameters/pmosParameters
 modelParameters             igbmod=0 igcmod=1 gidlmod=1
-modelparameters             saref=3.0e-6 sbref=3.0e-6 kuo=2e-8 kvsat=0.1 kvtho=2.5e-9
+modelparameters             saref=3.0e-6 sbref=3.0e-6 ku0=2e-8 kvsat=0.1 kvth0=2.5e-9
 
 test                        acnoise1g_st
 biases                      V(s)=0 V(b)=0 V(d)=-1.0
@@ -814,7 +814,7 @@ outputs                     N(g)
 instanceParameters          w=0.5e-6 l=0.1e-6 as=5e-12 ad=5e-12 ps=21e-6 pd=21e-6
 modelParameters             parameters/pmosParameters
 modelParameters             igbmod=0 igcmod=1 gidlmod=1
-modelparameters             saref=3.0e-6 sbref=3.0e-6 kuo=2e-8 kvsat=0.1 kvtho=2.5e-9
+modelparameters             saref=3.0e-6 sbref=3.0e-6 ku0=2e-8 kvsat=0.1 kvth0=2.5e-9
 
 test                        acnoise2g_st
 biases                      V(s)=0 V(b)=0 V(d)=-0.05
@@ -824,7 +824,7 @@ outputs                     N(g)
 instanceParameters          w=0.5e-6 l=0.1e-6 as=5e-12 ad=5e-12 ps=21e-6 pd=21e-6
 modelParameters             parameters/pmosParameters
 modelParameters             igbmod=0 igcmod=1 gidlmod=1
-modelparameters             saref=3.0e-6 sbref=3.0e-6 kuo=2e-8 kvsat=0.1 kvtho=2.5e-9
+modelparameters             saref=3.0e-6 sbref=3.0e-6 ku0=2e-8 kvsat=0.1 kvth0=2.5e-9
 
 test                        acnoise1d_sw
 biases                      V(s)=0 V(b)=0 V(d)=-1.0
@@ -834,7 +834,7 @@ outputs                     N(d)
 instanceParameters          w=10.0e-6 l=0.1e-6 as=5e-12 ad=5e-12 ps=21e-6 pd=21e-6
 modelParameters             parameters/pmosParameters
 modelParameters             igbmod=0 igcmod=1 gidlmod=1
-modelparameters             saref=3.0e-6 sbref=3.0e-6 kuo=2e-8 kvsat=0.1 kvtho=2.5e-9
+modelparameters             saref=3.0e-6 sbref=3.0e-6 ku0=2e-8 kvsat=0.1 kvth0=2.5e-9
 
 test                        acnoise2d_sw
 biases                      V(s)=0 V(b)=0 V(d)=-0.05
@@ -844,7 +844,7 @@ outputs                     N(d)
 instanceParameters          w=10.0e-6 l=0.1e-6 as=5e-12 ad=5e-12 ps=21e-6 pd=21e-6
 modelParameters             parameters/pmosParameters
 modelParameters             igbmod=0 igcmod=1 gidlmod=1
-modelparameters             saref=3.0e-6 sbref=3.0e-6 kuo=2e-8 kvsat=0.1 kvtho=2.5e-9
+modelparameters             saref=3.0e-6 sbref=3.0e-6 ku0=2e-8 kvsat=0.1 kvth0=2.5e-9
 
 test                        acnoise1d_lw
 biases                      V(s)=0 V(b)=0 V(d)=-1.0
@@ -854,7 +854,7 @@ outputs                     N(d)
 instanceParameters          w=10.0e-6 l=1e-6 as=5e-12 ad=5e-12 ps=21e-6 pd=21e-6
 modelParameters             parameters/pmosParameters
 modelParameters             igbmod=0 igcmod=1 gidlmod=1
-modelparameters             saref=3.0e-6 sbref=3.0e-6 kuo=2e-8 kvsat=0.1 kvtho=2.5e-9
+modelparameters             saref=3.0e-6 sbref=3.0e-6 ku0=2e-8 kvsat=0.1 kvth0=2.5e-9
 
 test                        acnoise2d_lw
 biases                      V(s)=0 V(b)=0 V(d)=-0.05
@@ -864,7 +864,7 @@ outputs                     N(d)
 instanceParameters          w=10.0e-6 l=1e-6 as=5e-12 ad=5e-12 ps=21e-6 pd=21e-6
 modelParameters             parameters/pmosParameters
 modelParameters             igbmod=0 igcmod=1 gidlmod=1
-modelparameters             saref=3.0e-6 sbref=3.0e-6 kuo=2e-8 kvsat=0.1 kvtho=2.5e-9
+modelparameters             saref=3.0e-6 sbref=3.0e-6 ku0=2e-8 kvsat=0.1 kvth0=2.5e-9
 
 test                        acnoise1d_lt
 biases                      V(s)=0 V(b)=0 V(d)=-1.0
@@ -874,7 +874,7 @@ outputs                     N(d)
 instanceParameters          w=0.5e-6 l=1e-6 as=5e-12 ad=5e-12 ps=21e-6 pd=21e-6
 modelParameters             parameters/pmosParameters
 modelParameters             igbmod=0 igcmod=1 gidlmod=1
-modelparameters             saref=3.0e-6 sbref=3.0e-6 kuo=2e-8 kvsat=0.1 kvtho=2.5e-9
+modelparameters             saref=3.0e-6 sbref=3.0e-6 ku0=2e-8 kvsat=0.1 kvth0=2.5e-9
 
 test                        acnoise2d_lt
 biases                      V(s)=0 V(b)=0 V(d)=-0.1
@@ -884,6 +884,6 @@ outputs                     N(d)
 instanceParameters          w=0.5e-6 l=1e-6 as=5e-12 ad=5e-12 ps=21e-6 pd=21e-6
 modelParameters             parameters/pmosParameters
 modelParameters             igbmod=0 igcmod=1 gidlmod=1
-modelparameters             saref=3.0e-6 sbref=3.0e-6 kuo=2e-8 kvsat=0.1 kvtho=2.5e-9
+modelparameters             saref=3.0e-6 sbref=3.0e-6 ku0=2e-8 kvsat=0.1 kvth0=2.5e-9
 
 
