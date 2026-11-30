@@ -6,6 +6,8 @@
 #
 # Rel   Date         Who               Comments
 # ===   ==========   ===============   ========
+# 1.7   11/30/2026   Dietmar Warning   stop with error message if the osdiFile is
+#                                      not found in the ngspice search path
 # 1.6   11/29/2026   Dietmar Warning   V(n1,n2) referenced biases, noise between two
 #                                      pins, Q output, m-factor of floating noise pin
 #                                      no longer changes the polarity factor of
@@ -28,6 +30,50 @@ if (defined($main::simulatorCommand)) {
 $netlistFile="ngspiceCkt";
 use strict;
 use File::Spec;
+use File::Basename;
+use Cwd;
+my $osdiFileChecked=0;
+
+#
+#   Check once that the osdi file can be found by ngspice, otherwise
+#   every simulation fails and only "no results" are reported.
+#   Search order as in ngspice: absolute path, $NGSPICE_OSDI_DIR,
+#   current directory, directory of the ngspice executable.
+#
+
+sub checkOsdiFile {
+    my($file)=@_;
+    my(@Dirs,$exe,$dir,$path);
+    return if ($osdiFileChecked++);
+    if (File::Spec->file_name_is_absolute($file)) {
+        return if (-f $file);
+        die("ERROR: cannot find osdi file $file, stopped");
+    }
+    if (defined($ENV{NGSPICE_OSDI_DIR}) && $ENV{NGSPICE_OSDI_DIR} ne "") {
+        push(@Dirs,$ENV{NGSPICE_OSDI_DIR});
+    }
+    push(@Dirs,Cwd::getcwd());
+    ($exe)=split(/\s+/,$simulate::simulatorCommand);
+    $exe =~ s/^"(.*)"$/$1/;
+    if ($exe !~ m![/\\]!) {
+        foreach $dir (File::Spec->path()) {
+            if (-f File::Spec->catfile($dir,$exe) || -f File::Spec->catfile($dir,"$exe.exe")) {
+                $exe=File::Spec->catfile($dir,$exe);
+                last;
+            }
+        }
+    }
+    if ($exe =~ m![/\\]!) {
+        push(@Dirs,dirname($exe));
+        $path=Cwd::realpath(-f $exe ? $exe : "$exe.exe"); # resolve symbolic links
+        push(@Dirs,dirname($path)) if (defined($path) && dirname($path) ne dirname($exe));
+    }
+    foreach $dir (@Dirs) {
+        return if (-f File::Spec->catfile($dir,$file));
+    }
+    die("ERROR: cannot find osdi file $file in\n    ".join("\n    ",@Dirs)."\n"
+        ."set NGSPICE_OSDI_DIR or copy the file next to the ngspice executable, stopped");
+}
 
 sub version {
     my($version,$vaVersion);
@@ -609,6 +655,7 @@ sub generateCommonNetlistInfo {
 #                    are passed as options (polarity=, alias=, ignore=, ...)
 #
         my ($osdifile,@bindopts) = split(/\s+/,$main::osdiFile);
+        &checkOsdiFile(($osdifile =~ /^(.*?\.osdi)(:\S+)?$/i) ? $1 : $osdifile);
         my %bindclass = (m => "mos", q => "bjt", d => "dio");
         my $class = $bindclass{lc($main::keyLetter)};
         print OF ".control";

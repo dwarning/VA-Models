@@ -57,10 +57,7 @@ sub processSetup {
             next;
         }
         if (s/^osdiFile\s+//i) {
-            $main::osdiFile=$_;
-#            if (! -f $main::osdiFile) {
-#                die("ERROR: cannot find file $main::osdiFile, stopped");
-#            }
+            $main::osdiFile=$_; # existence is checked by the simulator module
             next;
         }
         if (s/^(pins|terminals)\s+//i) {
