@@ -1,0 +1,5 @@
+# all text files with LF in repository and working copy
+* text=auto eol=lf
+# real DOS files
+*.bat text eol=crlf
+*.cmd text eol=crlf
