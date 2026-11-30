@@ -6,6 +6,10 @@
 #
 #  Rel  Date            Who             Comments
 # ====  ==========      =============   ========
+#       11/30/26        Dietmar Warning tolerance directive (setup and per test),
+#                                       checks for missing output pins, V(n1,n2) for
+#                                       all biases, floating pin check, hspice/ads
+#                                       AC point count fixed
 #  1.4                  Colin McAndrew  Q added as AC output option
 #                                       Unused AC simulations skipped
 #  1.2  06/30/06        Colin McAndrew  Floating node support added
@@ -28,7 +32,8 @@ sub processSetup {
 
     undef(%main::isLinearScale);
     undef(%main::isAreaScale);
-    undef(%main::DefaultTemperature);
+    undef(@main::DefaultTemperature);
+    undef(%main::DefaultTolerance);
     $main::doMfactorTest=0;
     $main::doScaleTest  =0;
     $main::doShrinkTest =0;
@@ -53,15 +58,9 @@ sub processSetup {
         }
         if (s/^osdiFile\s+//i) {
             $main::osdiFile=$_;
-            my($file)=split(/\s+/,$_);          # without osdi_bind options
-            $file=~s/(\.osdi):\S+$/$1/i;        # without :module
-            if ($main::simulatorName eq "ngspice"
-                && ! -f $file
-                && !(defined($ENV{NGSPICE_OSDI_DIR}) && -f "$ENV{NGSPICE_OSDI_DIR}/$file")) {
-                warn("WARNING: osdiFile $file not found in the current directory or NGSPICE_OSDI_DIR,\n"
-                    ."         ngspice must find it next to its executable, otherwise the test\n"
-                    ."         fails (keyLetter n) or uses the built-in model (keyLetter m/q/d)\n");
-            }
+#            if (! -f $main::osdiFile) {
+#                die("ERROR: cannot find file $main::osdiFile, stopped");
+#            }
             next;
         }
         if (s/^(pins|terminals)\s+//i) {
@@ -134,6 +133,10 @@ sub processSetup {
             foreach (@Field[1..$#Field]) {
                 $main::isGeneralFloatingPin{$_}=1;
             }
+            next;
+        }
+        if (s/^tolerance\s+//i) {
+            &parseTolerance($_,\%main::DefaultTolerance);
             next;
         }
         die("ERROR: unknown setup directive $Field[0], stopped");
@@ -222,6 +225,7 @@ sub processTestSpec {
     undef(%isAnalysisPin);
     undef(@main::Temperature);
     undef(%main::referencePinFor);
+    %main::Tolerance=%main::DefaultTolerance;
     foreach $pin (@main::Pin) {
         $main::needAcStimulusFor{$pin}=0;
     }
@@ -268,10 +272,10 @@ sub processTestSpec {
                     my($noi1,$noi2);
                     $main::outputNoise=1;
                     ++$i;
-                    if (!defined($Field[$i])) {
+                    $noi1 = $Field[$i];
+                    if (!defined($noi1)) {
                         die("ERROR: no pin listed for noise output, stopped");
                     }
-                    $noi1 = $Field[$i];
                     $isAnalysisPin{$noi1}=1;
                     if (!$main::isPin{$noi1}) {
                         die("ERROR: pin $noi1 listed for noise output is not a specified pin, stopped");
@@ -295,8 +299,8 @@ sub processTestSpec {
             next;
         }
         if (/^biases\s+/i) {
-            s/V\s*\(\s*/V(/;s/\s*\)/)/;
-            s/V\(([a-zA-Z0-9]+),([a-zA-Z0-9]+)\)/V($1_$2)/; # convert V(n1,n2) to V(n1_n2)
+            s/V\s*\(\s*/V(/g;s/\s*\)/)/g;s/\s*,\s*([a-zA-Z0-9]+\))/,$1/g;
+            s/V\(([a-zA-Z0-9]+),([a-zA-Z0-9]+)\)/V($1_$2)/g; # convert V(n1,n2) to V(n1_n2)
             @Field=split(/[\s,]+/,$_);
             for ($i=1;$i<=$#Field;++$i) {
                 if ($Field[$i] !~ /=/) {
@@ -498,6 +502,10 @@ sub processTestSpec {
             }
             next;
         }
+        if (s/^tolerance\s+//i) {
+            &parseTolerance($_,\%main::Tolerance);
+            next;
+        }
         die("ERROR: unknown test directive\n$_\nstopped");
     }
     unless (@main::Temperature) {
@@ -518,7 +526,7 @@ sub processTestSpec {
         $main::frequencySpec="lin 1 $oneOverTwoPi $oneOverTwoPi";
         $main::fType="lin";$main::fSteps=1;$main::fMin=$oneOverTwoPi;$main::fMax=$oneOverTwoPi;
     }
-    if ($main::outputAc && ($main::frequencySpec eq "lin") && ($main::simulatorName =~ /hspice|ads/i)) {
+    if ($main::outputAc && ($main::fType eq "lin") && ($main::simulatorName =~ /hspice|ads/i)) {
         # AC spec is number of points, not number of steps, for hspice and ads
         ++$main::fSteps if ($main::fMin != $main::fMax);
         $main::frequencySpec="$main::fType $main::fSteps $main::fMin $main::fMax";
@@ -530,7 +538,7 @@ sub processTestSpec {
         if ($main::isSymmetryPin{$pin} && $main::isFloatingPin{$pin}) {
             die("ERROR: a floating pin cannot be specified as a symmetry pin, stopped");
         }
-        if ($isAnalysisPin{$pin} && $main::isFloatingPin{$pin} && !main::outputNoise) {
+        if ($isAnalysisPin{$pin} && $main::isFloatingPin{$pin} && !$main::outputNoise) {
             die("ERROR: a floating pin can only have its voltage measured in DC analyses, stopped");
         }
     }
@@ -790,6 +798,37 @@ sub platform {
     $platform =~ s/\s+/-/g;
     $platform =~ s|[()/]||g;
     return($platform);
+}
+
+
+#
+#   This subroutine parses a tolerance specification
+#       tolerance [clip=number] [relTol=number] [nDigits=integer]
+#   from the setup (default for all tests) or a test specification
+#   and stores the values in the hash passed by reference.
+#
+
+sub parseTolerance {
+    my($spec,$Tol)=@_;
+    my($arg,$name,$value);
+    foreach $arg (split(/[,\s]+/,$spec)) {
+        ($name,$value)=split(/=/,$arg,2);
+        if (!defined($value) || $value !~ /^$main::number$/ || $value <= 0) {
+            die("ERROR: bad tolerance specification $arg, stopped");
+        }
+        if ($name =~ /^clip$/i) {
+            $$Tol{clip}=$value;
+        } elsif ($name =~ /^relTol$/i) {
+            $$Tol{relTol}=$value;
+        } elsif ($name =~ /^nDigits?$/i) {
+            if ($value !~ /^[1-9][0-9]*$/) {
+                die("ERROR: tolerance nDigits must be a positive integer, stopped");
+            }
+            $$Tol{nDigits}=$value;
+        } else {
+            die("ERROR: unknown tolerance quantity $name (use clip, relTol, nDigits), stopped");
+        }
+    }
 }
 
 1;

@@ -7,6 +7,8 @@ eval 'exec perl -S -x -w $0 ${1+"$@"}'
 #
 #  Rel  Date            Who             Comments
 # ====  ==========      =============   ========
+#       11/30/26        Dietmar Warning CMC default tolerances, qaSpec tolerance
+#                                       directive for the comparison to the reference
 #  1.2  06/30/06        Colin McAndrew  Floating node support added
 #  1.0  04/13/06        Colin McAndrew  Initial version
 #
@@ -103,14 +105,14 @@ undef($simulatorCommand);
 
 #
 #   These are the tolerances used to compare results
+#   (CMC defaults; can be overridden for the comparison to the
+#   reference results by the qaSpec tolerance directive, either
+#   in the setup part for all tests or within a test)
 #
 
-#$dcClip=1.0e-13;
-#$dcNdigit=6;
-#$dcRelTol=1.0e-6;
-$dcClip=5.0e-12;
-$dcNdigit=5;
-$dcRelTol=1.0e-5;
+$dcClip=1.0e-13;
+$dcNdigit=6;
+$dcRelTol=1.0e-6;
 
 $acClip=1.0e-20;
 $acNdigit=6;
@@ -331,14 +333,10 @@ if ($reallyVerbose) {
 } else {
     $flag="";
 }
-$nTestToDo=0;
-foreach $test (@Test) {++$nTestToDo if (!%doTest || $doTest{$test})}
-$nDone=0;
 foreach $test (@Test) {
     next if (%doTest && !$doTest{$test});
-    ++$nDone;
 
-    if ($verbose) {print "\n****** Running test ($simulatorName): $test ($nDone of $nTestToDo)"}
+    if ($verbose) {print "\n****** Running test ($simulatorName): $test"}
 
     undef($outputDc);
     undef($outputAc);
@@ -369,6 +367,11 @@ foreach $test (@Test) {
                 &simulate::runNoiseTest($variant,$simFile);
             }
             $clip=$noiseClip;$relTol=$noiseRelTol;$ndigit=$noiseNdigit;
+        }
+        if ($variant eq "standard") { # relaxed tolerances only against the reference
+            $clip=$Tolerance{clip}     if (defined($Tolerance{clip}));
+            $relTol=$Tolerance{relTol} if (defined($Tolerance{relTol}));
+            $ndigit=$Tolerance{nDigits} if (defined($Tolerance{nDigits}));
         }
         if (-r $refFile && -r $simFile) {
             $message=sprintf("     variant: %-20s************************ comparison failed\n",$variant);

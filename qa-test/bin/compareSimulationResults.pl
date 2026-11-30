@@ -8,6 +8,8 @@ eval 'exec perl -S -x -w $0 ${1+"$@"}'
 #  Rel  Date            Who             Comments
 # ====  ==========      =============   ========
 #  1.0  04/13/06        Colin McAndrew  Initial version
+#       11/30/26        Dietmar Warning Strip leading/trailing white space (CR of DOS files),
+#                                       missing parenthesis in non-numeric message
 #
 
 sub usage() {
@@ -198,7 +200,7 @@ sub compareResults {
         return("FAIL        (number of quantities simulated are different)") if ($#RefRes != $#SimRes);
         for ($i=1;$i<=$#RefRes;++$i) { # ignore first column, this is the sweep variable
             if ($RefRes[$i] !~ /^$main::number$/ || $SimRes[$i] !~ /^$main::number$/) {
-                return("FAIL        (non-numeric results");
+                return("FAIL        (non-numeric results)");
             }
             next if ($RefRes[$i] == $SimRes[$i]);
             $matchType=1 if ($matchType<1);
