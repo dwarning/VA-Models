@@ -7973,14 +7973,23 @@ analog begin : the_module
         // Load currents and charges:
         /* Absolute values of fourkt * gdnoise and fourkt * gsnoise used by Pankaj in May 2012*/
 
-        if (B4SOIrdsMod != 2) begin                      /* 2013.enh5, 2015.enh1 */ /* v4.6 */
+        /* As in the C code (b4soiset.c), there is no drain/source series resistance
+           node for rdsMod=0 if rsh*nrd (rsh*nrs) is zero: otherwise the 1e-3 Ohm floor
+           of B4SOIdrainResistance becomes a 1000 S branch (times m), which costs
+           precision in off-state currents and convergence. */
+        if (B4SOIrdsMod == 2 ||
+            (B4SOIrdsMod == 0 && B4SOIsheetResistance * B4SOIdrainSquares <= 0.0)) begin
+            V(d, di) <+ 0.0;
+        end else begin                                   /* 2013.enh5, 2015.enh1 */ /* v4.6 */
             I(d, di) <+ V(d,di) / Rd ;
             I(d, di) <+ white_noise( abs(fourkt * gdnoise), "rd");
+        end
+        if (B4SOIrdsMod == 2 ||
+            (B4SOIrdsMod == 0 && B4SOIsheetResistance * B4SOIsourceSquares <= 0.0)) begin
+            V(s, si) <+ 0.0;
+        end else begin
             I(s, si) <+ V(s,si) / Rs ;
             I(s, si) <+ white_noise( abs(fourkt * gsnoise), "rs");
-        end else begin
-            V(d, di) <+ 0.0;
-            V(s, si) <+ 0.0;
         end
 
         if (B4SOImode > 0) begin
