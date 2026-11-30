@@ -38,7 +38,7 @@ Actual version status:
 | psp104        | 104.0.0      |  [x]  |        | mvsg_cmc      | 3.2.0         |  [x]  |       |
 | **SOI MOSFET**|              |       |        | **IGBT**      |               |       |       |
 | l-lutsoi      | 102.7.0      |  [x]  |  [x]   | igbt3         | 1.0.0         |  [x]  |  [x]  |
-| bsim-soi      | 4.6.1        |  [x]  |  [x]   |               |               |       |       |
+| bsim-soi      | 4.7.1        |  [x]  |  [x]   |               |               |       |       |
 | hisim-soi     | 1.5.0        |  [x]  |        |               |               |       |       |
 | hisim-sotb    | 1.3.0        |  [x]  |        |               |               |       |       |
 

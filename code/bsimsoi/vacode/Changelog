@@ -1,3 +1,6 @@
+Update to version 4.7.1
+undef PORT_CONNECTED - using the 4 terminal version
+
 Prevent division by 0 for certain parameters
 
 Use disciplines.vams
