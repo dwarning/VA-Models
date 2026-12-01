@@ -618,10 +618,7 @@ sub generateCommonNetlistInfo {
     }
     foreach $pin (@main::Pin) {push(@Pin_x,"${pin}_x")}
     print OF ".options temp=$temperature gmin=1e-30 abstol=1e-14 vntol=1e-8 reltol=1e-6";
-    print OF ".control";
-    print OF "set numdgt=8";
-    print OF ".endc";
-    # print OF ".option numdgt=8";
+    print OF ".option numdgt=8";
     if ($variant=~/^scale$/) {
         die("ERROR: there is no scale or shrink option for ngspice, stopped");
     }
