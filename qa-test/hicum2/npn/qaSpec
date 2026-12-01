@@ -40,6 +40,7 @@ pins                        coll base emit subs
 //float                       therm
 checkPolarity               y
 osdiFile                    hicumL2V2p4p0.osdi
+simulatorOptions            gmin=1e-12
 
 test fgum_dc_npn_1D
 temperature -50 0 27 50 100 150
