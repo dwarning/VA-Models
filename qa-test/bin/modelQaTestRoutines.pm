@@ -6,6 +6,7 @@
 #
 #  Rel  Date            Who             Comments
 # ====  ==========      =============   ========
+#       12/01/26        Dietmar Warning tolerance directive per analysis type (dc, ac, noise)
 #       11/30/26        Dietmar Warning tolerance directive (setup and per test),
 #                                       checks for missing output pins, V(n1,n2) for
 #                                       all biases, floating pin check, hspice/ads
@@ -222,7 +223,7 @@ sub processTestSpec {
     undef(%isAnalysisPin);
     undef(@main::Temperature);
     undef(%main::referencePinFor);
-    %main::Tolerance=%main::DefaultTolerance;
+    undef(%main::Tolerance);
     foreach $pin (@main::Pin) {
         $main::needAcStimulusFor{$pin}=0;
     }
@@ -800,32 +801,59 @@ sub platform {
 
 #
 #   This subroutine parses a tolerance specification
-#       tolerance [clip=number] [relTol=number] [nDigits=integer]
+#       tolerance [dc|ac|noise] [clip=number] [relTol=number] [nDigits=integer]
 #   from the setup (default for all tests) or a test specification
-#   and stores the values in the hash passed by reference.
+#   and stores the values in the hash passed by reference. With an
+#   analysis type the values apply only to tests of that type, the
+#   keys are then prefixed by the type, e.g. "ac:clip".
 #
 
 sub parseTolerance {
     my($spec,$Tol)=@_;
-    my($arg,$name,$value);
-    foreach $arg (split(/[,\s]+/,$spec)) {
+    my($arg,$name,$value,$type,@Arg);
+    @Arg=split(/[,\s]+/,$spec);
+    $type="";
+    if (@Arg && $Arg[0] =~ /^(dc|ac|noise)$/i) {
+        $type=lc(shift(@Arg)).":";
+    }
+    if (!@Arg) {
+        die("ERROR: no tolerance values specified, stopped");
+    }
+    foreach $arg (@Arg) {
         ($name,$value)=split(/=/,$arg,2);
         if (!defined($value) || $value !~ /^$main::number$/ || $value <= 0) {
             die("ERROR: bad tolerance specification $arg, stopped");
         }
         if ($name =~ /^clip$/i) {
-            $$Tol{clip}=$value;
+            $$Tol{"${type}clip"}=$value;
         } elsif ($name =~ /^relTol$/i) {
-            $$Tol{relTol}=$value;
+            $$Tol{"${type}relTol"}=$value;
         } elsif ($name =~ /^nDigits?$/i) {
             if ($value !~ /^[1-9][0-9]*$/) {
                 die("ERROR: tolerance nDigits must be a positive integer, stopped");
             }
-            $$Tol{nDigits}=$value;
+            $$Tol{"${type}nDigits"}=$value;
         } else {
             die("ERROR: unknown tolerance quantity $name (use clip, relTol, nDigits), stopped");
         }
     }
+}
+
+#
+#   This subroutine returns the tolerance value for a quantity
+#   (clip, relTol, nDigits) and analysis type (dc, ac, noise),
+#   or undef if none was specified. Precedence: test with type,
+#   test without type, setup with type, setup without type.
+#
+
+sub tolerance {
+    my($quantity,$type)=@_;
+    my($Tol);
+    foreach $Tol (\%main::Tolerance,\%main::DefaultTolerance) {
+        return($$Tol{"$type:$quantity"}) if (defined($$Tol{"$type:$quantity"}));
+        return($$Tol{$quantity})         if (defined($$Tol{$quantity}));
+    }
+    return(undef);
 }
 
 1;

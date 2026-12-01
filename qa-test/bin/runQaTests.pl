@@ -7,6 +7,7 @@ eval 'exec perl -S -x -w $0 ${1+"$@"}'
 #
 #  Rel  Date            Who             Comments
 # ====  ==========      =============   ========
+#       12/01/26        Dietmar Warning qaSpec tolerance per analysis type
 #       11/30/26        Dietmar Warning CMC default tolerances, qaSpec tolerance
 #                                       directive for the comparison to the reference
 #  1.2  06/30/06        Colin McAndrew  Floating node support added
@@ -354,24 +355,24 @@ foreach $test (@Test) {
             if (($forceSimulation || ! -r $simFile) && !$onlyDoComparison) {
                 &simulate::runDcTest($variant,$simFile);
             }
-            $clip=$dcClip;$relTol=$dcRelTol;$ndigit=$dcNdigit;
+            $clip=$dcClip;$relTol=$dcRelTol;$ndigit=$dcNdigit;$type="dc";
         }
         if ($outputAc) {
             if (($forceSimulation || ! -r $simFile) && !$onlyDoComparison) {
                 &simulate::runAcTest($variant,$simFile);
             }
-            $clip=$acClip;$relTol=$acRelTol;$ndigit=$acNdigit;
+            $clip=$acClip;$relTol=$acRelTol;$ndigit=$acNdigit;$type="ac";
         }
         if ($outputNoise) {
             if (($forceSimulation || ! -r $simFile) && !$onlyDoComparison) {
                 &simulate::runNoiseTest($variant,$simFile);
             }
-            $clip=$noiseClip;$relTol=$noiseRelTol;$ndigit=$noiseNdigit;
+            $clip=$noiseClip;$relTol=$noiseRelTol;$ndigit=$noiseNdigit;$type="noise";
         }
         if ($variant eq "standard") { # relaxed tolerances only against the reference
-            $clip=$Tolerance{clip}     if (defined($Tolerance{clip}));
-            $relTol=$Tolerance{relTol} if (defined($Tolerance{relTol}));
-            $ndigit=$Tolerance{nDigits} if (defined($Tolerance{nDigits}));
+            $clip=&modelQa::tolerance("clip",$type)      if (defined(&modelQa::tolerance("clip",$type)));
+            $relTol=&modelQa::tolerance("relTol",$type)  if (defined(&modelQa::tolerance("relTol",$type)));
+            $ndigit=&modelQa::tolerance("nDigits",$type) if (defined(&modelQa::tolerance("nDigits",$type)));
         }
         if (-r $refFile && -r $simFile) {
             $message=sprintf("     variant: %-20s************************ comparison failed\n",$variant);
