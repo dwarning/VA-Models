@@ -14,6 +14,13 @@ cd bsim6/pmos
 ./run ngspice
 cd ../../
 
+cd bsimsoi/nmos
+./run ngspice
+cd ../../
+cd bsimsoi/pmos
+./run ngspice
+cd ../../
+
 cd hicum2/npn
 ./run ngspice
 cd ../../

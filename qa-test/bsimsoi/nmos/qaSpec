@@ -1,0 +1,1941 @@
+// CMC QA Suite for BSIM-SOI 4.7.1 (10/07/2026)
+
+keyLetter                   m
+nTypeSelectionArguments     nmos level=70
+pins                        d g s e   
+//verilogaFile                ../code/bsimsoi.va
+temperature                 27 -50 150 
+checkPolarity               no
+symmetricPins               d s
+scaleParameters             m
+osdiFile                    bsimsoi.osdi
+
+test                        01_DC_Sweep1
+biases                      V(s)=0 V(e)=0  
+biasList                    V(g)=-1.6,0.4,1.6
+biasSweep                   V(d)=0.1,1.5,0.1
+outputs                     I(d)
+instanceParameters          W=0.2e-6 L=0.04e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=1 IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        02_DC_Sweep2
+biases                      V(s)=0 V(e)=0   
+biasList                    V(g)=-1.6,0.4,1.6
+biasSweep                   V(d)=0.1,1.5,0.1
+outputs                     I(d)
+instanceParameters          W=0.2e-6 L=0.04e-6 SOIMOD=1 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=2   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        03_DC_Sweep3
+biases                      V(s)=0 V(e)=0  
+biasList                    V(g)=-1.6,0.4,1.6
+biasSweep                   V(d)=0.1,1.5,0.1
+outputs                     I(d)
+instanceParameters          W=0.2e-6 L=0.04e-6 SOIMOD=3 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=3  IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        04_DC_Sweep4
+biases                      V(s)=0 V(e)=0  
+biasList                    V(g)=-1.6,0.4,1.6
+biasSweep                   V(d)=0.1,1.5,0.1
+outputs                     I(d)
+instanceParameters          W=0.2e-6 L=0.06e-6 SOIMOD=2 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=3 IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        05_DC_Sweep5
+biases                      V(s)=0 V(e)=0  
+biasList                    V(g)=-1.6,0.4,1.6
+biasSweep                   V(d)=0.1,1.5,0.1
+outputs                     I(d)
+instanceParameters          W=0.2e-6 L=0.04e-6  SOIMOD=3 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=4 IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        06_DC_Sweep6
+biases                      V(s)=0 V(e)=0   
+biasList                    V(g)=-1.6,0.4,1.6
+biasSweep                   V(d)=0.1,1.5,0.1
+outputs                     I(d)
+instanceParameters          W=0.2e-6 L=0.04e-6  SOIMOD=1 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=3   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=3 CAPMOD=3
+
+test                        07_AC_Vd1
+temperature                 27 150
+biases                      V(s)=0 V(e)=0 V(g)=1.2  
+biasSweep                   V(d)=0.1,1.2,0.1
+outputs                     G(d,g) G(d,d) C(g,s) C(g,d)
+instanceParameters          W=0.2e-6 L=0.04e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=2
+
+test                        8_AC_Vd2
+temperature                 27 150
+biases                      V(s)=0 V(e)=0 V(g)=1.2  
+biasSweep                   V(d)=0.1,1.2,0.1
+outputs                     G(d,g) G(d,d) C(g,s) C(g,d)
+instanceParameters          W=0.2e-6 L=0.04e-6  SOIMOD=1 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        9_AC_Freq1
+temperature                 27
+biases                      V(s)=0 V(e)=0 V(d)=1.2 V(g)=1.2  
+freq                        dec 10 1e3 1e8
+outputs                     C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.2e-6 L=0.04e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=2
+
+test                        10_AC_Freq2
+temperature                 27
+biases                      V(s)=0 V(e)=0 V(d)=1.2 V(g)=1.2  
+freq                        dec 10 1e3 1e8
+outputs                     C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.2e-6 L=0.04e-6 SOIMOD=3 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        11_Noise1
+temperature                 27
+biases                      V(s)=0 V(e)=0 V(d)=1.0   
+biasList                    V(g)=0.6,0.8,1.0
+freq                        dec 10 1e3 1e8
+outputs                     N(d)
+instanceParameters          W=0.2e-6 L=0.04e-6  SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=0 CAPMOD=3
+
+test                        12_Noise2
+temperature                 27
+biases                      V(s)=0 V(e)=0 V(d)=1.0  
+biasList                    V(g)=0.6,0.8,1.0
+freq                        dec 10 1e3 1e8
+outputs                     N(d)
+instanceParameters          W=0.2e-6 L=0.04e-6  SOIMOD=1 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=1 TNOIMOD=1 CAPMOD=3
+
+test                        13_Noise3
+temperature                 27
+biases                      V(s)=0 V(e)=0 V(d)=1.0  
+biasList                    V(g)=0.6,0.8,1.0
+freq                        dec 10 1e3 1e8
+outputs                     N(d)
+instanceParameters          W=0.2e-6 L=0.04e-6 SOIMOD=3 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=1 TNOIMOD=2 CAPMOD=3
+
+test                        14_Noise4
+temperature                 27
+biases                      V(s)=0 V(e)=0 V(d)=1.0  
+biasList                    V(g)=0.6,0.8,1.0
+freq                        dec 10 1e3 1e8
+outputs                     N(d)
+instanceParameters          W=0.2e-6 L=0.04e-6 SOIMOD=3 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=1 TNOIMOD=3 CAPMOD=3
+
+test                        15_Idvg_core_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6  SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        16_Idvg_core_lw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        17_Idvg_core_lt
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=0.5e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        18_Idvg_core_st
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=0.5e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        19_Idvgb_core_sw
+biases                      V(s)=0 V(e)=-1.0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        20_Idvgb_core_lw
+biases                      V(s)=0 V(e)=-1.0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        21_Idvgb_core_lt
+biases                      V(s)=0 V(e)=-1.0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=0.5e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        22_Idvgb_core_st
+biases                      V(s)=0 V(e)=-1.0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=0.5e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        23_Idvd_core_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(g)=0.15,0.25,0.5,0.75,1.0
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6  SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        24_Idvd_core_lw
+biases                      V(s)=0 V(e)=0
+biasList                    V(g)=0.15,0.25,0.5,0.75,1.0
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=1e-6 SOIMOD=0  DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        25_Idvd_core_lt
+biases                      V(s)=0 V(e)=0
+biasList                    V(g)=0.15,0.25,0.5,0.75,1.0
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=0.5e-6 L=1e-6  SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        26_Idvd_core_st
+biases                      V(s)=0 V(e)=0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=0.5e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        27_Idvdb_core_sw
+biases                      V(s)=0 V(e)=-0.5
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        28_Idvdb_core_lw
+biases                      V(s)=0 V(e)=-1.0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        29_Idvdb_core_lt
+biases                      V(s)=0 V(e)=-1.0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=0.5e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        30_Idvdb_core_st
+biases                      V(s)=0 V(e)=-0.25
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=0.5e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        31_acvg_core_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=1e-20,1.0
+biasSweep                   V(g)=-1.2,1.2,0.4  
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters 
+modelParameters              MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        32_acvg_core_lw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=1e-20,1.0
+biasSweep                   V(g)=-1.2,1.2,0.4
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=1e-6  SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        33_acvg_core_lt
+biases                      V(s)=1e-20 V(e)=0
+biasList                    V(d)=0,1.0
+biasSweep                   V(g)=-1.2,1.2,0.4
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        34_acvg_core_st
+biases                      V(s)=1e-20 V(e)=0
+biasList                    V(d)=0,1.0
+biasSweep                   V(g)=-1.2,1.2,0.4
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        35_acvgb_core_sw
+biases                      V(s)=1e-20 V(e)=-1.0
+biasList                    V(d)=0,1.0
+biasSweep                   V(g)=-1.2,1.2,0.4
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        36_acvgb_core_lw
+biases                      V(s)=1e-20 V(e)=-1.0
+biasList                    V(d)=0,1.0
+biasSweep                   V(g)=-1.2,1.2,0.4
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=1e-6  SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        37_acvgb_core_lt
+biases                      V(s)=1e-20 V(e)=-1.0
+biasList                    V(d)=0,1.0
+biasSweep                   V(g)=-1.2,1.2,0.4
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        38_acvgb_core_st
+biases                      V(s)=1e-20 V(e)=-1.0
+biasList                    V(d)=0,1.0
+biasSweep                   V(g)=-1.2,1.2,0.4
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=1e-6  SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        39_acvd_core_sw
+biases                      V(s)=1e-20 V(e)=0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        40_acvd_core_lw
+biases                      V(s)=1e-20 V(e)=0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        41_acvd_core_lt
+biases                      V(s)=1e-20 V(e)=0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        42_acvd_core_st
+biases                      V(s)=1e-20 V(e)=0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=0.1e-6  SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        43_acvdb_core_sw
+biases                      V(s)=1e-20 V(e)=-1.0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        44_acvdb_core_lw
+biases                      V(s)=1e-20 V(e)=-1.0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters              MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        45_acvdb_core_lt
+biases                      V(s)=1e-20 V(e)=-1.0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=1e-6  SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        46_acvdb_core_st
+biases                      V(s)=1e-20 V(e)=-1.0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        47_acfreq_core_sw
+temperature                 27
+biases                      V(s)=0 V(e)=0 V(d)=1.0 V(g)=1.0
+freq                        dec 10 1e3 1e8
+outputs                     C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        48_acfreq_core_lw
+temperature                 27
+biases                      V(s)=0 V(e)=0 V(d)=1.0 V(g)=1.0
+freq                        dec 10 1e3 1e8
+outputs                     C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=1e-6 SOIMOD=0  DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        49_acfreq_core_lt
+temperature                 27
+biases                      V(s)=0 V(e)=0 V(d)=1.0 V(g)=1.0
+freq                        dec 10 1e3 1e8
+outputs                     C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=1e-6 SOIMOD=0  DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        50_acfreq_core_st
+temperature                 27
+biases                      V(s)=0 V(e)=0 V(d)=1.0 V(g)=1.0
+freq                        dec 10 1e3 1e8
+outputs                     C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=1e-6 SOIMOD=0  DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+//Just the core device with diodes but no vg sweeps
+
+test                        51_Idvd_diode_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(g)=0.15,0.25,0.5,0.75,1.0
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6 AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0  DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        52_Idvd_diode_lw
+biases                      V(s)=0 V(e)=0
+biasList                    V(g)=0.15,0.25,0.5,0.75,1.0
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=1e-6 AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6  SOIMOD=0  DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        53_Idvd_diode_lt
+biases                      V(s)=0 V(e)=0
+biasList                    V(g)=0.15,0.25,0.5,0.75,1.0
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=0.5e-6 L=1e-6 AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0  DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        54_Idvd_diode_st
+biases                      V(s)=0 V(e)=0
+biasList                    V(g)=0.15,0.25,0.5,0.75,1.0
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=0.5e-6 L=0.1e-6 AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0  DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        55_Idvdb_diode_sw
+biases                      V(s)=0 V(e)=-0.5
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6 AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0  DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        56_Idvdb_diode_lw
+biases                      V(s)=0 V(e)=-1.0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=1e-6 AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0  DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        57_Idvdb_diode_lt
+biases                      V(s)=0 V(e)=-1.0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=0.5e-6 L=1e-6 AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        58_Idvdb_diode_st
+biases                      V(s)=0 V(e)=-0.25
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=0.5e-6 L=0.1e-6 AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        59_acvd_diode_sw
+biases                      V(s)=1e-20 V(e)=0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=0.1e-6  AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        60_acvd_diode_lw
+biases                      V(s)=1e-20 V(e)=0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=1e-6  AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                       61_acvd_diode_lt
+biases                      V(s)=1e-20 V(e)=0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=1e-6  AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        62_acvd_diode_st
+biases                      V(s)=1e-20 V(e)=0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=0.1e-6  AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        63_acvdb_diode_sw
+biases                      V(s)=1e-20 V(e)=-1.0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=0.1e-6  AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        64_acvdb_diode_lw
+biases                      V(s)=1e-20 V(e)=-1.0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=1e-6  AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        65_acvdb_diode_lt
+biases                      V(s)=1e-20 V(e)=-1.0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=1e-6  AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        66_acvdb_diode_st
+biases                      V(s)=1e-20 V(e)=-1.0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=0.1e-6  AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        67_acfreq_diode_sw
+temperature                 27
+biases                      V(s)=0 V(e)=0 V(d)=1.0 V(g)=1.0
+freq                        dec 10 1e3 1e8
+outputs                     C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=0.1e-6  AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0  DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        68_acfreq_diode_lw
+temperature                 27
+biases                      V(s)=0 V(e)=0 V(d)=1.0 V(g)=1.0
+freq                        dec 10 1e3 1e8
+outputs                     C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=1e-6 AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        69_acfreq_diode_lt
+temperature                 27
+biases                      V(s)=0 V(e)=0 V(d)=1.0 V(g)=1.0
+freq                        dec 10 1e3 1e8
+outputs                     C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=1e-6 AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0  DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        70_acfreq_diode_st
+temperature                 27
+biases                      V(s)=0 V(e)=0 V(d)=1.0 V(g)=1.0
+freq                        dec 10 1e3 1e8
+outputs                     C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=1e-6 AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0  DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+//core device with gate currents
+
+test                        71_Idvg_ig_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        72_Idvg_ig_lw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                       73_Idvg_ig_lt
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=0.5e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        74_Idvg_ig_st
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=0.5e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        75_Idvgb_ig_sw
+biases                      V(s)=0 V(e)=-1.0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=0  DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        76_Idvgb_ig_lw
+biases                      V(s)=0 V(e)=-1.0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        77_Idvgb_ig_lt
+biases                      V(s)=0 V(e)=-1.0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=0.5e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        78_Idvgb_ig_st
+biases                      V(s)=0 V(e)=-1.0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=0.5e-6 L=0.11e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        79_Idvd_ig_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(g)=0.25,0.5,0.75,1
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        80_Idvd_ig_lw
+biases                      V(s)=0 V(e)=0
+biasList                    V(g)=0.25,0.5,0.75,1
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        81_Idvd_ig_lt
+biases                      V(s)=0 V(e)=0
+biasList                    V(g)=0.25,0.5,0.75,1
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=0.5e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        82_Idvd_ig_st
+biases                      V(s)=0 V(e)=0
+biasList                    V(g)=0.25,0.5,0.75,1
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=0.5e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        83_Idvdb_ig_sw
+biases                      V(s)=0 V(e)=-1.0
+biasList                    V(g)=0.25,0.5,0.75,1
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        84_Idvdb_ig_lw
+biases                      V(s)=0 V(e)=-1.0
+biasList                    V(g)=0.25,0.5,0.75,1
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        85_Idvdb_ig_lt
+biases                      V(s)=0 V(e)=-1.0
+biasList                    V(g)=0.25,0.5,0.75,1
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=0.5e-6 L=1e-6 SOIMOD=0  DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 
+
+test                        86_Idvdb_ig_st
+biases                      V(s)=0 V(e)=-0.25
+biasList                    V(g)=0.25,0.5,0.75,1
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=0.5e-6 L=0.1e-6 SOIMOD=0  DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        87_acvg_ig_sw
+biases                      V(s)=1e-20 V(e)=0
+biasList                    V(d)=0,1.0
+biasSweep                   V(g)=-1.2,1.2,0.4
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=0.1e-6  SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 AGB1=3.7622e-8
+
+test                        88_acvg_ig_lw
+biases                      V(s)=1e-20 V(e)=0
+biasList                    V(d)=0,1.0
+biasSweep                   V(g)=-1.2,1.2,0.4
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        89_acvg_ig_lt
+biases                      V(s)=1e-20 V(e)=0
+biasList                    V(d)=0,1.0
+biasSweep                   V(g)=-1.2,1.2,0.4
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        90_acvg_ig_st
+biases                      V(s)=1e-20 V(e)=0
+biasList                    V(d)=0,1.0
+biasSweep                   V(g)=-1.2,1.2,0.4
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        91_acvgb_ig_sw
+biases                      V(s)=1e-20 V(e)=-1.0
+biasList                    V(d)=0,1.0
+biasSweep                   V(g)=-1.2,1.2,0.4
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=0  DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 AGB1=3.7622e-8
+
+test                        92_acvgb_ig_lw
+biases                      V(s)=1e-20 V(e)=-1.0
+biasList                    V(d)=0,1.0
+biasSweep                   V(g)=-1.2,1.2,0.4
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=1e-6 SOIMOD=0  DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        93_acvgb_ig_lt
+biases                      V(s)=1e-20 V(e)=-1.0
+biasList                    V(d)=0,1.0
+biasSweep                   V(g)=-1.2,1.2,0.4
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=1e-6 SOIMOD=0  DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        94_acvgb_ig_st
+biases                      V(s)=1e-20 V(e)=-1.0
+biasList                    V(d)=0,1.0
+biasSweep                   V(g)=-1.2,1.2,0.4
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=1e-6 SOIMOD=0  DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        95_acvd_ig_sw
+biases                      V(s)=1e-20 V(e)=0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=0 
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 AGB1=3.7622e-8
+
+test                        96_acvd_ig_lw
+biases                      V(s)=1e-20 V(e)=0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0 
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 AGB1=3.7622e-8
+
+test                        97_acvd_ig_lt
+biases                      V(s)=1e-20 V(e)=0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        98_acvd_ig_st
+biases                      V(s)=1e-20 V(e)=0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 
+
+test                        99_acvdb_ig_sw
+biases                      V(s)=1e-20 V(e)=-1.0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          w=10.0e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 AGB1=3.7622e-8
+
+test                        100_acvdb_ig_lw
+biases                      V(s)=1e-20 V(e)=-1.0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 AGB1=3.7622e-8
+
+test                        101_acvdb_ig_lt
+biases                      V(s)=1e-20 V(e)=-1.0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                       102_acvdb_ig_st
+biases                      V(s)=1e-20 V(e)=-1.0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        103_acfreq_ig_sw
+temperature                 27
+biases                      V(s)=0 V(e)=0 V(d)=1.0 V(g)=1.0
+freq                        dec 10 1e3 1e8
+outputs                     C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        104_acfreq_ig_lw
+temperature                 27
+biases                      V(s)=0 V(e)=0 V(d)=1.0 V(g)=1.0
+freq                        dec 10 1e3 1e8
+outputs                     C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        105_acfreq_ig_lt
+temperature                 27
+biases                      V(s)=0 V(e)=0 V(d)=1.0 V(g)=1.0
+freq                        dec 10 1e3 1e8
+outputs                     C(g,g) C(g,s) C(g,d)
+instanceParameters          w=0.5e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        106_acfreq_ig_st
+temperature                 27
+biases                      V(s)=0 V(e)=0 V(d)=1.0 V(g)=1.0
+freq                        dec 10 1e3 1e8
+outputs                     C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+//missing impact ionization
+//Core with GIDL
+
+test                        107_Idvg_gidl_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        108_Idvg_gidl_lw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=1e-6  SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        109_Idvg_gidl_lt
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=0.5e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        110_Idvg_gidl_st
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=0.5e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        111_Idvgb_gidl_sw
+biases                      V(s)=0 V(e)=-1.0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        112_Idvgb_gidl_lw
+biases                      V(s)=0 V(e)=-1.0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        113_Idvgb_gidl_lt
+biases                      V(s)=0 V(e)=-1.0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=0.5e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        114_Idvgb_gidl_st
+biases                      V(s)=0 V(e)=-1.0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=0.5e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        115_Idvd_gidl_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(g)=0.15,0.25,0.5,0.75,1.0
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        116_Idvd_gidl_lw
+biases                      V(s)=0 V(e)=0
+biasList                    V(g)=0.15,0.25,0.5,0.75,1.0
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        117_Idvd_gidl_lt
+biases                      V(s)=0 V(e)=0
+biasList                    V(g)=0.15,0.25,0.5,0.75,1.0
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=0.5e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        118_Idvd_gidl_st
+biases                      V(s)=0 V(e)=0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=0.5e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        119_Idvdb_gidl_sw
+biases                      V(s)=0 V(e)=-1.0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        120_Idvdb_gidl_lw
+biases                      V(s)=0 V(e)=-1.0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        121_Idvdb_gidl_lt
+biases                      V(s)=0 V(e)=-1.0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=0.5e-6 L=1e-6  SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        122_Idvdb_gidl_st
+biases                      V(s)=0 V(e)=-0.5
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=0.5e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        123_acvg_gidL_sw
+biases                      V(s)=1e-20 V(e)=0
+biasList                    V(d)=0,1.0
+biasSweep                   V(g)=-1.2,1.2,0.4
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        124_acvg_gidl_lw
+biases                      V(s)=1e-20 V(e)=0
+biasList                    V(d)=0,1.0
+biasSweep                   V(g)=-1.2,1.2,0.4
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        125_acvg_gidl_lt
+biases                      V(s)=1e-20 V(e)=0
+biasList                    V(d)=0,1.0
+biasSweep                   V(g)=-1.2,1.2,0.4
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        126_acvg_gidl_st
+biases                      V(s)=1e-20 V(e)=0
+biasList                    V(d)=0,1.0
+biasSweep                   V(g)=-1.2,1.2,0.4
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        127_acvgb_gidl_sw
+biases                      V(s)=1e-20 V(e)=-1.0
+biasList                    V(d)=0,1.0
+biasSweep                   V(g)=-1.2,1.2,0.4
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        128_acvgb_gidl_lw
+biases                      V(s)=1e-20 V(e)=-1.0
+biasList                    V(d)=0,1.0
+biasSweep                   V(g)=-1.2,1.2,0.4
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        129_acvgb_gidl_lt
+biases                      V(s)=1e-20 V(e)=-1.0
+biasList                    V(d)=0,1.0
+biasSweep                   V(g)=-1.2,1.2,0.4
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        130_acvgb_gidl_st
+biases                      V(s)=1e-20 V(e)=-1.0
+biasList                    V(d)=0,1.0
+biasSweep                   V(g)=-1.2,1.2,0.4
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        131_acvd_gidl_sw
+biases                      V(s)=1e-20 V(e)=0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        132_acvd_gidl_lw
+biases                      V(s)=1e-20 V(e)=0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        133_acvd_gidl_lt
+biases                      V(s)=1e-20 V(e)=0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        134_acvd_gidl_st
+biases                      V(s)=1e-20 V(e)=0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        135_acvdb_gidl_sw
+biases                      V(s)=1e-20 V(e)=-1.0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        136_acvdb_gidl_lw
+biases                      V(s)=1e-20 V(e)=-1.0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        137_acvdb_gidl_lt
+biases                      V(s)=1e-20 V(e)=-1.0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        138_acvdb_gidl_st
+biases                      V(s)=1e-20 V(e)=-1.0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+biasSweep                   V(d)=-0.2,1.2,0.2
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        139_acfreq_gidl_sw
+temperature                 27
+biases                      V(s)=0 V(e)=0 V(d)=1.0 V(g)=1.0
+freq                        dec 10 1e3 1e8
+outputs                     C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        140_acfreq_gidl_lw
+temperature                 27
+biases                      V(s)=0 V(e)=0 V(d)=1.0 V(g)=1.0
+freq                        dec 10 1e3 1e8
+outputs                     C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        141_acfreq_gidl_lt
+temperature                 27
+biases                      V(s)=0 V(e)=0 V(d)=1.0 V(g)=1.0
+freq                        dec 10 1e3 1e8
+outputs                     C(g,g) C(g,s) C(g,d)
+instanceParameters          w=0.5e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        142_acfreq_gidl_st
+temperature                 27
+biases                      V(s)=0 V(e)=0 V(d)=1.0 V(g)=1.0
+freq                        dec 10 1e3 1e8
+outputs                     C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.5e-6 L=1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+//core with STI stress no efefct with these parameters, skipping here
+
+//noise with everything
+test                        143_acnoise1g_sw
+biases                      V(s)=0 V(e)=0 V(d)=1.0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+freq                        dec 10 1e2 1e8
+outputs                     N(g)
+instanceParameters          W=10.0e-6 L=0.1e-6 AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=1 FNOIMOD=0 TNOIMOD=0 CAPMOD=3
+modelparameters             SAREF=3.0e-6 SBREF=3.0e-6 KU0=2e-8 KVSAT=0.1 KVTH0=2.5e-9
+
+test                        144_acnoise1g_sw
+biases                      V(s)=0 V(e)=0 V(d)=1.0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+freq                        dec 10 1e2 1e8
+outputs                     N(g)
+instanceParameters          W=10.0e-6 L=0.1e-6 AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=1 FNOIMOD=0 TNOIMOD=1 CAPMOD=3
+modelparameters             SAREF=3.0e-6 SBREF=3.0e-6 KU0=2e-8 KVSAT=0.1 KVTH0=2.5e-9
+
+test                        145_acnoise1g_sw
+biases                      V(s)=0 V(e)=0 V(d)=1.0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+freq                        dec 10 1e2 1e8
+outputs                     N(g)
+instanceParameters          W=10.0e-6 L=0.1e-6 AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+modelparameters             SAREF=3.0e-6 SBREF=3.0e-6 KU0=2e-8 KVSAT=0.1 KVTH0=2.5e-9
+
+test                        146_acnoise2g_sw
+biases                      V(s)=0 V(e)=0 V(d)=0.05
+biasList                    V(g)=0.25,0.5,0.75,1.0
+freq                        dec 10 1e2 1e8
+outputs                     N(g)
+instanceParameters          W=10.0e-6 L=0.1e-6 AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+modelparameters             SAREF=3.0e-6 SBREF=3.0e-6 KU0=2e-8 KVSAT=0.1 KVTH0=2.5e-9
+
+test                        147_acnoise1g_lw
+biases                      V(s)=0 V(e)=0 V(d)=1.0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+freq                        dec 10 1e2 1e8
+outputs                     N(g)
+instanceParameters          W=10.0e-6 L=1e-6 AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+modelparameters             SAREF=3.0e-6 SBREF=3.0e-6 KU0=2e-8 KVSAT=0.1 KVTH0=2.5e-9
+
+test                        148_acnoise2g_lw
+biases                      V(s)=0 V(e)=0 V(d)=0.05
+biasList                    V(g)=0.25,0.5,0.75,1.0
+freq                        dec 10 1e2 1e8
+outputs                     N(g) 
+instanceParameters          W=10.0e-6 L=1e-6 AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+modelparameters             SAREF=3.0e-6 SBREF=3.0e-6 KU0=2e-8 KVSAT=0.1 KVTH0=2.5e-9
+
+test                        149_acnoise1g_lt
+biases                      V(s)=0 V(e)=0 V(d)=1.0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+freq                        dec 10 1e2 1e8
+outputs                     N(g) 
+instanceParameters          W=0.5e-6 L=1e-6 AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+modelparameters             SAREF=3.0e-6 SBREF=3.0e-6 KU0=2e-8 KVSAT=0.1 KVTH0=2.5e-9
+
+test                        150_acnoise2g_lt
+biases                      V(s)=0 V(e)=0 V(d)=0.05
+biasList                    V(g)=0.25,0.5,0.75,1.0
+freq                        dec 10 1e2 1e8
+outputs                     N(g) 
+instanceParameters          W=0.5e-6 L=1e-6 AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+modelparameters             SAREF=3.0e-6 SBREF=3.0e-6 KU0=2e-8 KVSAT=0.1 KVTH0=2.5e-9
+
+test                        151_acnoise1g_st
+biases                      V(s)=0 V(e)=0 V(d)=1.0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+freq                        dec 10 1e2 1e8
+outputs                     N(g) 
+instanceParameters          W=0.5e-6 L=0.1e-6 AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+modelparameters             SAREF=3.0e-6 SBREF=3.0e-6 KU0=2e-8 KVSAT=0.1 KVTH0=2.5e-9
+
+test                        152_acnoise2g_st
+biases                      V(s)=0 V(e)=0 V(d)=0.05
+biasList                    V(g)=0.25,0.5,0.75,1.0
+freq                        dec 10 1e2 1e8
+outputs                     N(g) 
+instanceParameters          W=0.5e-6 L=0.1e-6 AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+modelparameters             SAREF=3.0e-6 SBREF=3.0e-6 KU0=2e-8 KVSAT=0.1 KVTH0=2.5e-9
+
+test                        153_acnoise1d_sw
+biases                      V(s)=0 V(e)=0 V(d)=1.0
+temperature                 27
+biasList                    V(g)=0.25,0.5,0.75,1.0
+freq                        dec 10 1e3 1e8
+outputs                     N(d)
+instanceParameters          W=10.0e-6 L=0.1e-6 AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+modelparameters             SAREF=3.0e-6 SBREF=3.0e-6 KU0=2e-8 KVSAT=0.1 KVTH0=2.5e-9
+
+test                        154_acnoise2d_sw
+biases                      V(s)=0 V(e)=0 V(d)=0.05
+temperature                 -50
+biasList                    V(g)=0.25,0.5,0.75,1.0
+freq                        dec 10 1e2 1e8
+outputs                     N(d)
+instanceParameters          W=10.0e-6 L=0.1e-6 AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+modelparameters             SAREF=3.0e-6 SBREF=3.0e-6 KU0=2e-8 KVSAT=0.1 KVTH0=2.5e-9
+
+test                        155_acnoise1d_lw
+biases                      V(s)=0 V(e)=0 V(d)=1
+temperature                 27
+biasList                    V(g)=0.25,0.5,0.75,1.0
+freq                        dec 10 1e3 1e8
+outputs                     N(d)
+instanceParameters          W=10e-6 L=1e-6 AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+modelparameters             SAREF=3.0e-6 SBREF=3.0e-6 KU0=2e-8 KVSAT=0.1 KVTH0=2.5e-9
+
+test                        156_acnoise2d_lw
+biases                      V(s)=0 V(e)=0 V(d)=0.05
+temperature                 -50
+biasList                    V(g)=0.25,0.5,0.75,1.0
+freq                        dec 10 1e2 1e8
+outputs                     N(d)
+instanceParameters          W=10.0e-6 L=0.1e-6 AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+modelparameters             SAREF=3.0e-6 SBREF=3.0e-6 KU0=2e-8 KVSAT=0.1 KVTH0=2.5e-9
+
+test                        157_acnoise1d_st
+biases                      V(s)=0 V(e)=0 V(d)=1
+temperature                 -50
+biasList                    V(g)=0.25,0.5,0.75,1.0
+freq                        dec 10 1e2 1e8
+outputs                     N(d)
+instanceParameters          w=0.5e-6 L=1e-6 AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+modelparameters             SAREF=3.0e-6 SBREF=3.0e-6 KU0=2e-8 KVSAT=0.1 KVTH0=2.5e-9 
+
+test                        158_acnoise2d_st
+biases                      V(s)=0 V(e)=0 V(d)=0.05
+temperature                 -50
+biasList                    V(g)=0.25,0.5,0.75,1.0
+freq                        dec 10 1e2 1e8
+outputs                     N(d)
+instanceParameters          W=10e-6 L=0.1e-6 AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+modelparameters             SAREF=3.0e-6 SBREF=3.0e-6 KU0=2e-8 KVSAT=0.1 KVTH0=2.5e-9
+
+test                        159_acnoise1g_sw
+biases                      V(s)=0 V(e)=0 V(d)=1.0
+biasList                    V(g)=0.25,0.5,0.75,1.0
+freq                        dec 10 1e2 1e8
+outputs                     N(g)
+instanceParameters          W=10.0e-6 L=0.1e-6 AS=5e-12 AD=5e-12 PS=21e-6 PD=21e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=1 IGCMOD=1 GIDLMOD=1 FNOIMOD=0 TNOIMOD=3 CAPMOD=3
+modelparameters             SAREF=3.0e-6 SBREF=3.0e-6 KU0=2e-8 KVSAT=0.1 KVTH0=2.5e-9
+
+//QA TEST FOR SHMOD=1
+test                        160_DC_Sweep3
+biases                      V(s)=0 V(e)=0  
+biasList                    V(g)=-1.6,0.4,1.6
+biasSweep                   V(d)=0.1,1.5,0.1
+outputs                     I(d)
+instanceParameters          W=0.2e-6 L=0.04e-6 SOIMOD=0 SHMOD=1  RTH0= 0.02 CTH0= 1E-005 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=3  IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 
+
+test                        161_DC_Sweep3
+biases                      V(s)=0 V(e)=0  
+biasList                    V(g)=-1.6,0.4,1.6
+biasSweep                   V(d)=0.1,1.5,0.1
+outputs                     I(d)
+instanceParameters          W=0.2e-6 L=0.04e-6 SOIMOD=1 SHMOD=1 RTH0= 0.02 CTH0= 1E-005 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=3  IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3    
+
+ 
+//AC TEST FOR SHMOD=1
+test                        162_AC_Vd1
+temperature                 27 150
+biases                      V(s)=0 V(e)=0 V(g)=1.2  
+biasSweep                   V(d)=0.1,1.2,0.1
+outputs                     G(d,g) G(d,d) C(g,s) C(g,d)
+instanceParameters          W=0.2e-6 L=0.04e-6 SOIMOD=0 SHMOD=1  RTH0= 0.02 CTH0= 1E-005 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=2 
+
+test                        163_AC_Vd1
+temperature                 27 150
+biases                      V(s)=0 V(e)=0 V(g)=1.2  
+biasSweep                   V(d)=0.1,1.2,0.1
+outputs                     G(d,g) G(d,d) C(g,s) C(g,d)
+instanceParameters          W=0.2e-6 L=0.04e-6 SOIMOD=1 SHMOD=1  RTH0= 0.02 CTH0= 1E-005 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=2 
+
+
+// Test for TNODEOUT = 1
+
+test                        164_AC_Vd1
+temperature                 27 150
+biases                      V(s)=0 V(e)=0 V(g)=1.2  
+biasSweep                   V(d)=0.1,1.2,0.1
+outputs                     G(d,g) G(d,d) C(g,s) C(g,d)
+instanceParameters          W=0.2e-6 L=0.04e-6 SOIMOD=0 TNODEOUT = 1 SHMOD=1 RTH0= 0.02 CTH0= 1E-005 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=2   
+
+test                        165_AC_Vd1
+temperature                 27 150
+biases                      V(s)=0 V(e)=0 V(g)=1.2  
+biasSweep                   V(d)=0.1,1.2,0.1
+outputs                     G(d,g) G(d,d) C(g,s) C(g,d)
+instanceParameters          W=0.2e-6 L=0.04e-6 SOIMOD=1 TNODEOUT = 1 SHMOD=1  RTH0= 0.02 CTH0= 1E-005
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=2 
+
+
+// TEST FOR RGATEMOD=1,2,3
+
+test                        166_Idvg_core_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=0  DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 RGATEMOD=1
+
+test                        167_Idvg_core_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6  SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 RGATEMOD=2
+
+test                        168_Idvg_core_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 RGATEMOD=3
+
+
+test                        169_Idvg_core_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=1 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 RGATEMOD=1
+
+test                        170_Idvg_core_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=1 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 RGATEMOD=2
+
+test                        171_Idvg_core_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=1 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 RGATEMOD=3
+
+test                        172_Idvg_core_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=2 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 RGATEMOD=1
+
+test                        173_Idvg_core_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=2 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 RGATEMOD=2
+
+test                        174_Idvg_core_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=2 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 RGATEMOD=3
+
+//TEST FOR RDSMOD=1,2
+
+test                        175_Idvg_core_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=5e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 RDSMOD=1
+
+test                        176_Idvg_core_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 RDSMOD=2
+
+test                        177_Idvg_core_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=5e-6 SOIMOD=1 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 RDSMOD=1
+
+test                        178_Idvg_core_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=1 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 RDSMOD=2
+
+test                        179_Idvg_core_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=5e-6 SOIMOD=2 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 RDSMOD=1
+
+test                        180_Idvg_core_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=2 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 RDSMOD=2
+
+//test for  IIIMOD = 1
+test                        181_Idvg_core_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 IIIMOD=1
+
+test                        182_Idvg_core_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=1 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 IIIMOD=1
+
+test                        183_Idvg_core_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=2 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 IIIMOD=1
+
+//test for  VGSTCVMOD = 2
+
+test                        184_AC_Freq1
+temperature                 27
+biases                      V(s)=0 V(e)=0 V(d)=1.2 V(g)=1.2  
+freq                        dec 10 1e3 1e8
+outputs                     C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.2e-6 L=0.04e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=2 VGSTCVMOD = 2
+
+test                        185_AC_Freq1
+temperature                 27
+biases                      V(s)=0 V(e)=0 V(d)=1.2 V(g)=1.2  
+freq                        dec 10 1e3 1e8
+outputs                     C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.2e-6 L=0.04e-6 SOIMOD=1 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=2 VGSTCVMOD = 2
+
+
+test                        186_AC_Freq1
+temperature                 27
+biases                      V(s)=0 V(e)=0 V(d)=1.2 V(g)=1.2  
+freq                        dec 10 1e3 1e8
+outputs                     C(g,g) C(g,s) C(g,d)
+instanceParameters          W=0.2e-6 L=0.04e-6 SOIMOD=2 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=2 VGSTCVMOD = 2
+
+// test for BJTOFF = 1
+test                        187_Idvg_core_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=0  BJTOFF=1 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+
+// TEST FOR BINUNIT=0
+test                        188_DC_Sweep3
+biases                      V(s)=0 V(e)=0  
+biasList                    V(g)=-1.6,0.4,1.6
+biasSweep                   V(d)=0.1,1.5,0.1
+outputs                     I(d)
+instanceParameters          W=0.2e-6 L=0.04e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=3  IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 BINUNIT=0
+
+
+//TEST FOR  NODECHK =0
+test                        189_DC_Sweep3
+biases                      V(s)=0 V(e)=0  
+biasList                    V(g)=-1.6,0.4,1.6
+biasSweep                   V(d)=0.1,1.5,0.1
+outputs                     I(d)
+instanceParameters          W=0.2e-6 L=0.04e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=3  IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3  NODECHK =0
+
+
+test                        190_DC_Sweep3
+biases                      V(s)=0 V(e)=0  
+biasList                    V(g)=-1.6,0.4,1.6
+biasSweep                   V(d)=0.1,1.5,0.1
+outputs                     I(d)
+instanceParameters          W=0.2e-6 L=0.04e-6 SOIMOD=1 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=3  IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3  NODECHK =0
+
+
+
+//TEST FOR  PARAMCHK =0
+test                        191_DC_Sweep3
+biases                      V(s)=0 V(e)=0  
+biasList                    V(g)=-1.6,0.4,1.6
+biasSweep                   V(d)=0.1,1.5,0.1
+outputs                     I(d)
+instanceParameters          W=0.2e-6 L=0.04e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=3  IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3  NODECHK =0  PARAMCHK = 1
+
+//TEST FOR  MTRLMOD  =1
+test                        192_DC_Sweep1
+biases                      V(s)=0 V(e)=0  
+biasList                    V(g)=-1.6,0.4,1.6
+biasSweep                   V(d)=0.1,1.5,0.1
+outputs                     I(d)
+instanceParameters          W=0.2e-6 L=0.04e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1 IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 MTRLMOD  =1
+
+
+test                        193_DC_Sweep1
+biases                      V(s)=0 V(e)=0  
+biasList                    V(g)=-1.6,0.4,1.6
+biasSweep                   V(d)=0.1,1.5,0.1
+outputs                     I(d)
+instanceParameters          W=0.2e-6 L=0.04e-6 SOIMOD=1 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1 IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 MTRLMOD  =1
+
+
+
+test                        194_Idvg_gidl_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 MTRLMOD  =1
+
+test                        195_Idvg_gidl_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=1 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 MTRLMOD  =1
+
+
+test                        196_Idvg_gidl_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=2 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=1 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 MTRLMOD  =1
+
+
+
+test                        197_acfreq_core_sw
+temperature                 27
+biases                      V(s)=0 V(e)=0 V(d)=1.0 V(g)=1.0
+freq                        dec 10 1e3 1e8
+outputs                     C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 MTRLMOD  =1
+
+// test for  FDMOD = 1
+test                        198_Idvg_core_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=1 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 FDMOD = 1
+
+// test for  RBODYMOD = 1
+
+test                        199_Idvg_core_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0.25,1.15,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=0.1e-6  SOIMOD=1 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 RBODYMOD = 1
+
+test                        200_acvg_core_sw
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=1e-20,1.0
+biasSweep                   V(g)=-1.2,1.2,0.4  
+outputs                     G(d,g) C(g,g) C(g,s) C(g,d)
+instanceParameters          W=10.0e-6 L=0.1e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters 
+modelParameters             MOBMOD=1   IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 RBODYMOD = 1
+
+// test for  IDS0MULTMOD = 1,2
+
+test                        201_DC_Sweep1
+biases                      V(s)=0 V(e)=0  
+biasList                    V(g)=-1.6,0.4,1.6
+biasSweep                   V(d)=0.1,1.5,0.1
+outputs                     I(d)
+instanceParameters          W=0.2e-6 L=0.04e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1 IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 IDS0MULTMOD= 1
+
+test                        202_DC_Sweep1
+biases                      V(s)=0 V(e)=0  
+biasList                    V(g)=-1.6,0.4,1.6
+biasSweep                   V(d)=0.1,1.5,0.1
+outputs                     I(d)
+instanceParameters          W=0.2e-6 L=0.04e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1 IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 IDS0MULTMOD= 2
+
+test                        203_DC_Sweep1
+biases                      V(s)=0 V(e)=0  
+biasList                    V(g)=-1.6,0.4,1.6
+biasSweep                   V(d)=0.1,1.5,0.1
+outputs                     I(d)
+instanceParameters          W=0.2e-6 L=0.04e-6 SOIMOD=1 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1 IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 IDS0MULTMOD = 1
+
+test                        204_DC_Sweep1
+biases                      V(s)=0 V(e)=0  
+biasList                    V(g)=-1.6,0.4,1.6
+biasSweep                   V(d)=0.1,1.5,0.1
+outputs                     I(d)
+instanceParameters          W=0.2e-6 L=0.04e-6 SOIMOD=1 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0 NGCON=1.0
+modelParameters             parameters/nmosParameters
+modelParameters             MOBMOD=1 IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3 IDS0MULTMOD= 2
+
+// Added tests
+
+test                        205_DC_Sweep
+biases                      V(s)=0 V(e)=0  
+biasList                    V(g)=-1.6,0.4,1.6
+biasSweep                   V(d)=0.1,1.5,0.1
+outputs                     I(d)
+instanceParameters          W=0.2e-6 L=0.04e-6 SOIMOD=0 DTEMP= 0.0 NF=1 SA=0.0 SB=0.0 SD=0.0 NRD=1.0 NRS=1.0 NRB=1.0 FRBODY=1.0 RBDB=50.0 RBSB=50.0 DELVTO=0.0 NBC=0.0 NSEG=1 PDBCP=0.0   PSBCP=0.0 AGBCP=0.0  AGBCP2=0.0 AGBCPD =0.0 AEBCP=0.0 MULT_I=1.0 MULT_Q =1.0 MULT_FN=1.0
+modelParameters             parameters/nmosParametersCheck
+modelParameters             MOBMOD=1 IGBMOD=0 IGCMOD=0 GIDLMOD=0 FNOIMOD=0 TNOIMOD=2 CAPMOD=3
+
+test                        206_MISC
+biases                      V(s)=0 V(e)=0
+biasList                    V(d)=0.05,1.0
+biasSweep                   V(g)=0,1.2,0.1
+outputs                     I(d) I(g) I(e) I(s)
+instanceParameters          W=10.0e-6 L=1e-6 SOIMOD=1 SHMOD=1 RTH0=0.02 CTH0=2.0e-05 NF=2 NRS=2 NRD=2 NRB=2 FRBODY=0.9 NSEG=2 NGCON=2 NBC=1 SA=1.0e-9 SB=1.0e-9 SD=1.0e-9 DTEMP=0.001 DELVTO=0.001 RBDB=60 RBSB=60 PDBCP=1.0e-12 PSBCP=1.0e-12 AGBCP=1.0e-12 AGBCP2=1.0e-12 AGBCPD=1.0e-12 AEBCP=1.0e-12 MULT_I=1.05 MULT_Q=1.05 MULT_FN=1.05
+modelParameters             parameters/nmosParameters
+
