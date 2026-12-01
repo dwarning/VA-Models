@@ -521,7 +521,7 @@ sub runDcTest {
             }
             print OF "x1 ".join(" ",@main::Pin)." mysub";
             if (defined($main::biasSweepSpec)) {
-                print OF ".dc v_$main::biasSweepPin $main::biasSweepSpec";
+                print OF ".dc v_$main::biasSweepPin $start $stop $step";
             } elsif (defined($main::tempSweepSpec)) {
                 print OF ".dc temp $start $stop $step";
             }
@@ -617,10 +617,11 @@ sub generateCommonNetlistInfo {
         }
     }
     foreach $pin (@main::Pin) {push(@Pin_x,"${pin}_x")}
-    # print OF ".options temp=$temperature gmin=1e-3 abstol=1e-12 reltol=1e-6";
-    print OF ".options temp=$temperature abstol=1e-14 reltol=1e-4";
-    print OF ".option numdgt=8";
-    # print OF ".options temp=$temperature";
+    print OF ".options temp=$temperature gmin=1e-30 abstol=1e-14 vntol=1e-8 reltol=1e-6";
+    print OF ".control";
+    print OF "set numdgt=8";
+    print OF ".endc";
+    # print OF ".option numdgt=8";
     if ($variant=~/^scale$/) {
         die("ERROR: there is no scale or shrink option for ngspice, stopped");
     }
