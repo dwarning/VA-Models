@@ -9,6 +9,8 @@ checkPolarity               no
 symmetricPins               d s
 scaleParameters             m
 osdiFile                    bsimsoi.osdi
+// g(d,g) at Vd~0 is numerical noise (1e-19..1e-20 S) in any simulator
+tolerance                   ac clip=1e-16
 
 test                        01_DC_Sweep1
 biases                      V(s)=0 V(e)=0
