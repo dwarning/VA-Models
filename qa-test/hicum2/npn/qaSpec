@@ -36,7 +36,7 @@
 
 keyLetter                   q
 pins                        coll base emit subs
-//verilogaFile                vacode/hicumL2V2p4p0.va
+verilogaFile                ../../../code/hicum2/vacode/hicumL2V2p4p0.va
 //float                       therm
 checkPolarity               y
 osdiFile                    hicumL2V2p4p0.osdi

@@ -3,7 +3,7 @@
 keyLetter                   m
 nTypeSelectionArguments     pmos level=70
 pins                        d g s e
-//verilogaFile                ../code/bsimsoi.va
+verilogaFile                ../../../code/bsimsoi/vacode/bsimsoi.va
 temperature                 27 -50 150
 checkPolarity               no
 symmetricPins               d s
