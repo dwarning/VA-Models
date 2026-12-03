@@ -37,6 +37,7 @@ symmetricPins               d s
 scaleParameters             m
 verilogaFile                ../../../code/bsim4/vacode/bsim4.va
 osdiFile                    bsim4.osdi
+simulatorOptions            gmin=1e-15 reltol=1e-5
 
 //
 // Specific tests

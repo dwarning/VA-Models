@@ -15,12 +15,12 @@
 //
 
 `ifdef hspice
-nTypeSelectionArguments nmos level=77 version=6.1.1
-pTypeSelectionArguments pmos level=77 version=6.1.1
+nTypeSelectionArguments pmos level=77 version=6.1.1
+pTypeSelectionArguments nmos level=77 version=6.1.1
 `endif
 `ifdef ngspice
-nTypeSelectionArguments nmos level=77 version=6.1.1
-pTypeSelectionArguments pmos level=77 version=6.1.1
+nTypeSelectionArguments pmos level=77 version=6.1.1
+pTypeSelectionArguments nmos level=77 version=6.1.1
 `endif
 
 //

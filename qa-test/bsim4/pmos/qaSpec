@@ -15,8 +15,8 @@
 //
 
 `ifdef ngspice
-nTypeSelectionArguments nmos level=14 version=4.8.0
-pTypeSelectionArguments pmos level=14 version=4.8.0
+nTypeSelectionArguments pmos level=14 version=4.8.0
+pTypeSelectionArguments nmos level=14 version=4.8.0
 `endif
 `ifdef hspice
 nTypeSelectionArguments pmos level=54 version=4.8
@@ -37,6 +37,7 @@ symmetricPins               d s
 scaleParameters             m
 verilogaFile                ../../../code/bsim4/vacode/bsim4.va
 osdiFile                    bsim4.osdi
+simulatorOptions            gmin=1e-15 reltol=1e-5
 
 //
 // Specific tests
